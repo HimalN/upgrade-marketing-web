@@ -18,14 +18,14 @@ export default async function PricingPage() {
   ]);
 
   return (
-    <div className="pt-28 pb-16 bg-[#080808]">
+    <div className="pt-28 pb-16 bg-[#0B1026]">
       {/* Header */}
       <section className="py-16 sm:py-20 text-center relative overflow-hidden">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-[#D6A64B]/10 rounded-full blur-[140px] pointer-events-none" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-[#2563FF]/10 rounded-full blur-[140px] pointer-events-none" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#171717] border border-[#D6A64B]/35 shadow-lg">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#D6A64B]" />
-            <span className="text-xs font-bold tracking-widest text-[#F5DFA9] uppercase">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1E293B] border border-[#2563FF]/35 shadow-lg">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2563FF]" />
+            <span className="text-xs font-bold tracking-widest text-[#93C5FD] uppercase">
               TRANSPARENT VALUE ARCHITECTURE
             </span>
           </div>
@@ -45,10 +45,10 @@ export default async function PricingPage() {
       <PricingSection packages={packages} />
 
       {/* Pricing FAQ Section */}
-      <section className="py-20 border-t border-zinc-800/80 bg-[#0c0c0c]">
+      <section className="py-20 border-t border-zinc-800/80 bg-[#0B1026]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="text-center space-y-3">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#D6A64B]">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#2563FF]">
               CLARITY & ASSURANCE
             </span>
             <h2 className="text-3xl font-black text-white">Frequently Asked Investment Questions</h2>
@@ -58,10 +58,10 @@ export default async function PricingPage() {
             {faqs.slice(0, 4).map((faq) => (
               <div
                 key={faq.id}
-                className="p-6 rounded-2xl bg-[#111111] border border-zinc-800 space-y-3"
+                className="p-6 rounded-2xl bg-[#1E293B] border border-zinc-800 space-y-3"
               >
                 <h4 className="text-base font-bold text-white flex items-center gap-2">
-                  <HelpCircle className="w-4 h-4 text-[#D6A64B] shrink-0" />
+                  <HelpCircle className="w-4 h-4 text-[#2563FF] shrink-0" />
                   <span>{faq.question}</span>
                 </h4>
                 <p className="text-sm text-zinc-400 leading-relaxed pl-6">{faq.answer}</p>
@@ -72,7 +72,7 @@ export default async function PricingPage() {
           <div className="text-center pt-4">
             <Link
               href="/faq"
-              className="text-xs uppercase tracking-wider font-bold text-[#E8C477] hover:underline"
+              className="text-xs uppercase tracking-wider font-bold text-[#06B6D4] hover:underline"
             >
               View Full FAQ Knowledgebase →
             </Link>

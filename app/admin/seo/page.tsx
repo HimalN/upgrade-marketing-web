@@ -40,7 +40,7 @@ export default function SeoManagementPage() {
         <button
           onClick={handleSave}
           disabled={isSaving}
-          className="px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#D6A64B] via-[#E8C477] to-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:shadow-xl transition-all disabled:opacity-50"
+          className="px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#2563FF] via-[#06B6D4] to-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:shadow-xl transition-all disabled:opacity-50"
         >
           <Save className="w-4 h-4" />
           <span>Save SEO</span>
@@ -48,8 +48,8 @@ export default function SeoManagementPage() {
       </div>
 
       {/* Google Preview Card */}
-      <div className="p-6 rounded-2xl bg-[#111111] border border-zinc-800 space-y-2">
-        <span className="text-[10px] uppercase font-bold text-[#D6A64B] tracking-wider">
+      <div className="p-6 rounded-2xl bg-[#1E293B] border border-zinc-800 space-y-2">
+        <span className="text-[10px] uppercase font-bold text-[#2563FF] tracking-wider">
           GOOGLE SERP SIMULATION PREVIEW
         </span>
         <div className="space-y-1">
@@ -61,18 +61,18 @@ export default function SeoManagementPage() {
         </div>
       </div>
 
-      <form onSubmit={handleSave} className="p-8 rounded-3xl bg-[#111111] border border-zinc-800 space-y-6 text-xs">
+      <form onSubmit={handleSave} className="p-8 rounded-3xl bg-[#1E293B] border border-zinc-800 space-y-6 text-xs">
         <div className="space-y-4">
           <div>
             <label className="font-semibold text-zinc-300 block mb-1">
-              Global Meta Title Tag <span className="text-[#D6A64B]">*</span>
+              Global Meta Title Tag <span className="text-[#2563FF]">*</span>
             </label>
             <input
               type="text"
               value={seo.site_title}
               onChange={(e) => setSeo((prev) => ({ ...prev, site_title: e.target.value }))}
               required
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
 
@@ -85,7 +85,7 @@ export default function SeoManagementPage() {
               value={seo.meta_description}
               onChange={(e) => setSeo((prev) => ({ ...prev, meta_description: e.target.value }))}
               required
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
 
@@ -95,7 +95,7 @@ export default function SeoManagementPage() {
               type="text"
               value={seo.keywords}
               onChange={(e) => setSeo((prev) => ({ ...prev, keywords: e.target.value }))}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
 
@@ -106,7 +106,7 @@ export default function SeoManagementPage() {
                 type="url"
                 value={seo.canonical_url}
                 onChange={(e) => setSeo((prev) => ({ ...prev, canonical_url: e.target.value }))}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
             <div>
@@ -115,7 +115,7 @@ export default function SeoManagementPage() {
                 type="text"
                 value={seo.og_image}
                 onChange={(e) => setSeo((prev) => ({ ...prev, og_image: e.target.value }))}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
           </div>
@@ -126,7 +126,7 @@ export default function SeoManagementPage() {
                 type="checkbox"
                 checked={seo.enable_indexing}
                 onChange={(e) => setSeo((prev) => ({ ...prev, enable_indexing: e.target.checked }))}
-                className="w-4 h-4 accent-[#D6A64B] rounded"
+                className="w-4 h-4 accent-[#2563FF] rounded"
               />
               <span className="font-semibold text-white">
                 Permit Search Engine Indexing (Robots: index, follow)
@@ -138,7 +138,7 @@ export default function SeoManagementPage() {
         <div className="pt-4 border-t border-zinc-800 flex justify-end">
           <button
             type="submit"
-            className="px-6 py-2.5 rounded-xl bg-[#D6A64B] text-[#080808] font-bold uppercase tracking-wider hover:bg-[#E8C477]"
+            className="px-6 py-2.5 rounded-xl bg-[#2563FF] text-white font-bold uppercase tracking-wider hover:bg-[#06B6D4]"
           >
             Save Meta Settings
           </button>

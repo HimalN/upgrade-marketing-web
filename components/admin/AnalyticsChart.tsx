@@ -24,12 +24,12 @@ export default function AnalyticsChart({ data }: ChartProps) {
         >
           <defs>
             <linearGradient id="goldGradient" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="5%" stopColor="#D6A64B" stopOpacity={0.35} />
-              <stop offset="95%" stopColor="#D6A64B" stopOpacity={0.0} />
+              <stop offset="5%" stopColor="#2563FF" stopOpacity={0.35} />
+              <stop offset="95%" stopColor="#2563FF" stopOpacity={0.0} />
             </linearGradient>
             <linearGradient id="cyanGradient" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="5%" stopColor="#E8C477" stopOpacity={0.2} />
-              <stop offset="95%" stopColor="#E8C477" stopOpacity={0.0} />
+              <stop offset="5%" stopColor="#06B6D4" stopOpacity={0.2} />
+              <stop offset="95%" stopColor="#06B6D4" stopOpacity={0.0} />
             </linearGradient>
           </defs>
           <CartesianGrid strokeDasharray="3 3" stroke="#222222" />
@@ -42,8 +42,8 @@ export default function AnalyticsChart({ data }: ChartProps) {
           <YAxis stroke="#666666" fontSize={11} tickLine={false} />
           <Tooltip
             contentStyle={{
-              backgroundColor: "#171717",
-              borderColor: "rgba(214, 166, 75, 0.4)",
+              backgroundColor: "#1E293B",
+              borderColor: "rgba(37, 99, 255, 0.4)",
               borderRadius: "8px",
               color: "#ffffff",
               fontSize: "12px",
@@ -52,7 +52,7 @@ export default function AnalyticsChart({ data }: ChartProps) {
           <Area
             type="monotone"
             dataKey="inquiries"
-            stroke="#D6A64B"
+            stroke="#2563FF"
             strokeWidth={2}
             fillOpacity={1}
             fill="url(#goldGradient)"

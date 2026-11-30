@@ -105,7 +105,7 @@ export default function PricingManagementPage() {
 
         <button
           onClick={handleCreateNew}
-          className="px-5 py-2.5 rounded-xl bg-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:bg-[#E8C477]"
+          className="px-5 py-2.5 rounded-xl bg-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:bg-[#06B6D4]"
         >
           <Plus className="w-4 h-4" />
           <span>New Package</span>
@@ -115,7 +115,7 @@ export default function PricingManagementPage() {
       {isEditing && (
         <form
           onSubmit={handleSave}
-          className="p-6 rounded-3xl bg-[#111111] border border-[#D6A64B] space-y-4 text-xs"
+          className="p-6 rounded-3xl bg-[#1E293B] border border-[#2563FF] space-y-4 text-xs"
         >
           <div className="flex items-center justify-between pb-3 border-b border-zinc-800">
             <h3 className="font-bold text-white text-base">Package Setup</h3>
@@ -137,7 +137,7 @@ export default function PricingManagementPage() {
                 onChange={(e) => setCurrentPkg((prev) => ({ ...prev, name: e.target.value }))}
                 required
                 placeholder="e.g. Growth Accelerator"
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
             <div>
@@ -148,7 +148,7 @@ export default function PricingManagementPage() {
                 onChange={(e) => setCurrentPkg((prev) => ({ ...prev, price: e.target.value }))}
                 required
                 placeholder="e.g. $3,600 or Custom"
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
             <div>
@@ -161,7 +161,7 @@ export default function PricingManagementPage() {
                     billing_type: e.target.value as "one-time" | "monthly" | "custom",
                   }))
                 }
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               >
                 <option value="one-time">One-Time Project</option>
                 <option value="monthly">Monthly Retainer</option>
@@ -176,7 +176,7 @@ export default function PricingManagementPage() {
               rows={2}
               value={currentPkg.description || ""}
               onChange={(e) => setCurrentPkg((prev) => ({ ...prev, description: e.target.value }))}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
             />
           </div>
 
@@ -189,7 +189,7 @@ export default function PricingManagementPage() {
               value={featuresText}
               onChange={(e) => setFeaturesText(e.target.value)}
               placeholder="Brand Guideline Documentation&#10;Next.js Web Experience&#10;Social Media Templates"
-              className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
             />
           </div>
 
@@ -201,7 +201,7 @@ export default function PricingManagementPage() {
                 onChange={(e) =>
                   setCurrentPkg((prev) => ({ ...prev, is_popular: e.target.checked }))
                 }
-                className="w-4 h-4 accent-[#D6A64B] rounded"
+                className="w-4 h-4 accent-[#2563FF] rounded"
               />
               <span className="font-semibold text-white">Highlight as Popular (Gold Ribbon)</span>
             </label>
@@ -213,7 +213,7 @@ export default function PricingManagementPage() {
                 onChange={(e) =>
                   setCurrentPkg((prev) => ({ ...prev, is_published: e.target.checked }))
                 }
-                className="w-4 h-4 accent-[#D6A64B] rounded"
+                className="w-4 h-4 accent-[#2563FF] rounded"
               />
               <span className="font-semibold text-white">Published & Visible</span>
             </label>
@@ -229,7 +229,7 @@ export default function PricingManagementPage() {
             </button>
             <button
               type="submit"
-              className="px-5 py-2 rounded-lg bg-[#D6A64B] text-[#080808] font-bold"
+              className="px-5 py-2 rounded-lg bg-[#2563FF] text-white font-bold"
             >
               Save Package
             </button>
@@ -242,15 +242,15 @@ export default function PricingManagementPage() {
         {packages.map((pkg) => (
           <div
             key={pkg.id}
-            className={`p-6 rounded-3xl bg-[#111111] border flex flex-col justify-between ${
-              pkg.is_popular ? "border-[#D6A64B]" : "border-zinc-800"
+            className={`p-6 rounded-3xl bg-[#1E293B] border flex flex-col justify-between ${
+              pkg.is_popular ? "border-[#2563FF]" : "border-zinc-800"
             }`}
           >
             <div className="space-y-3">
               <div className="flex items-center justify-between">
                 <div>
                   <h4 className="font-bold text-white text-base">{pkg.name}</h4>
-                  <span className="text-xs text-[#E8C477]">{pkg.service_name}</span>
+                  <span className="text-xs text-[#06B6D4]">{pkg.service_name}</span>
                 </div>
                 <div className="text-right">
                   <span className="text-xl font-black text-white">{pkg.price}</span>
@@ -276,7 +276,7 @@ export default function PricingManagementPage() {
               <div className="space-x-2">
                 <button
                   onClick={() => handleEdit(pkg)}
-                  className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#D6A64B] text-zinc-300 hover:text-black"
+                  className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#2563FF] text-zinc-300 hover:text-black"
                 >
                   <Edit2 className="w-3.5 h-3.5" />
                 </button>

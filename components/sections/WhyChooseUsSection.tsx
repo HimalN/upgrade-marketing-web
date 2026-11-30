@@ -52,15 +52,15 @@ const PILLARS = [
 
 export default function WhyChooseUsSection() {
   return (
-    <section id="why-us" className="py-20 bg-[#080808] relative overflow-hidden border-t border-[rgba(214,166,75,0.15)] scroll-mt-20 lg:scroll-mt-24">
+    <section id="why-us" className="py-20 bg-transparent relative overflow-hidden border-t border-[rgba(37, 99, 255,0.15)] scroll-mt-20 lg:scroll-mt-24">
       {/* Background glow */}
-      <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-96 h-96 bg-[#D6A64B]/5 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-96 h-96 bg-[#2563FF]/5 rounded-full blur-[140px] pointer-events-none" />
 
       <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 relative z-10">
         <div className="text-center max-w-2xl mx-auto mb-14 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#171717] border border-[#D6A64B]/30">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#D6A64B]" />
-            <span className="text-[10px] sm:text-xs font-semibold tracking-wider text-[#E8C477]">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1E293B] border border-[#2563FF]/30">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2563FF]" />
+            <span className="text-[10px] sm:text-xs font-semibold tracking-wider text-[#06B6D4]">
               The Upgrade Advantage
             </span>
           </div>
@@ -82,14 +82,14 @@ export default function WhyChooseUsSection() {
             return (
               <div
                 key={idx}
-                className="group relative p-6 sm:p-8 rounded-2xl bg-[#111111] border border-[rgba(214,166,75,0.2)] hover:border-[#D6A64B]/60 transition-all duration-300 hover:shadow-[0_10px_30px_rgba(214,166,75,0.15)] flex flex-col justify-between"
+                className="group relative p-6 sm:p-8 rounded-2xl bg-[#1E293B]/75 backdrop-blur-md border border-[rgba(37, 99, 255,0.2)] hover:border-[#2563FF]/60 transition-all duration-300 hover:shadow-[0_10px_30px_rgba(37, 99, 255,0.15)] flex flex-col justify-between"
               >
                 <div className="space-y-4">
-                  <div className="w-14 h-14 rounded-xl bg-[#171717] border border-[#D6A64B]/40 flex items-center justify-center text-[#E8C477] group-hover:border-[#E8C477] group-hover:scale-105 transition-all shadow-md">
+                  <div className="w-14 h-14 rounded-xl bg-[#1E293B] border border-[#2563FF]/40 flex items-center justify-center text-[#06B6D4] group-hover:border-[#06B6D4] group-hover:scale-105 transition-all shadow-md">
                     <Icon className="w-6 h-6" />
                   </div>
 
-                  <h3 className="text-xl font-bold text-white group-hover:text-[#E8C477] transition-colors">
+                  <h3 className="text-xl font-bold text-white group-hover:text-[#06B6D4] transition-colors">
                     {pillar.title}
                   </h3>
 
@@ -97,8 +97,8 @@ export default function WhyChooseUsSection() {
                 </div>
 
                 <div className="pt-6 mt-6 border-t border-zinc-800/60 flex items-center justify-between text-xs font-semibold text-zinc-500">
-                  <span className="text-[#D6A64B]/70 uppercase tracking-wider">Advantage 0{idx + 1}</span>
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#D6A64B]/40 group-hover:bg-[#D6A64B] transition-colors" />
+                  <span className="text-[#2563FF]/70 uppercase tracking-wider">Advantage 0{idx + 1}</span>
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#2563FF]/40 group-hover:bg-[#2563FF] transition-colors" />
                 </div>
               </div>
             );
@@ -109,7 +109,7 @@ export default function WhyChooseUsSection() {
         <div className="mt-16 text-center">
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-[#E8C477] transition-colors group"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-[#06B6D4] transition-colors group"
           >
             <span>Have a specific agency requirement? Let&apos;s talk</span>
             <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />

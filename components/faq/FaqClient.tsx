@@ -43,14 +43,14 @@ export default function FaqClient({ initialFaqs = [] }: FaqClientProps) {
   return (
     <div className="space-y-10">
       {/* Search and Category Filter */}
-      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 p-6 rounded-2xl bg-[#111111] border border-[rgba(214,166,75,0.22)]">
+      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 p-6 rounded-2xl bg-[#1E293B] border border-[rgba(37, 99, 255,0.22)]">
         <div className="flex flex-wrap items-center gap-2">
           <button
             onClick={() => setSelectedCategory("all")}
             className={`px-4 py-2 rounded-full text-xs font-bold transition-all ${
               selectedCategory === "all"
-                ? "bg-[#D6A64B] text-[#080808]"
-                : "bg-[#171717] text-zinc-400 hover:text-white border border-zinc-800"
+                ? "bg-[#2563FF] text-white"
+                : "bg-[#1E293B] text-zinc-400 hover:text-white border border-zinc-800"
             }`}
           >
             All Questions ({initialFaqs.length})
@@ -61,8 +61,8 @@ export default function FaqClient({ initialFaqs = [] }: FaqClientProps) {
               onClick={() => setSelectedCategory(cat)}
               className={`px-4 py-2 rounded-full text-xs font-bold transition-all ${
                 selectedCategory === cat
-                  ? "bg-[#D6A64B] text-[#080808]"
-                  : "bg-[#171717] text-zinc-400 hover:text-white border border-zinc-800"
+                  ? "bg-[#2563FF] text-white"
+                  : "bg-[#1E293B] text-zinc-400 hover:text-white border border-zinc-800"
               }`}
             >
               {cat}
@@ -77,21 +77,21 @@ export default function FaqClient({ initialFaqs = [] }: FaqClientProps) {
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search questions..."
-            className="w-full bg-[#080808] border border-zinc-800 rounded-full pl-10 pr-4 py-2 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-[#D6A64B] transition-colors"
+            className="w-full bg-[#0B1026] border border-zinc-800 rounded-full pl-10 pr-4 py-2 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-[#2563FF] transition-colors"
           />
         </div>
       </div>
 
       {/* Accordion List */}
       {filteredFaqs.length === 0 ? (
-        <div className="py-16 text-center rounded-2xl bg-[#111111] border border-zinc-800 space-y-3">
+        <div className="py-16 text-center rounded-2xl bg-[#1E293B] border border-zinc-800 space-y-3">
           <p className="text-zinc-400 text-sm">No matching questions found.</p>
           <button
             onClick={() => {
               setSelectedCategory("all");
               setSearchQuery("");
             }}
-            className="text-xs font-bold text-[#E8C477] hover:underline"
+            className="text-xs font-bold text-[#06B6D4] hover:underline"
           >
             Reset Search
           </button>
@@ -103,20 +103,20 @@ export default function FaqClient({ initialFaqs = [] }: FaqClientProps) {
             return (
               <div
                 key={faq.id}
-                className="rounded-2xl overflow-hidden bg-[#111111] border border-[rgba(214,166,75,0.2)] transition-all duration-300"
+                className="rounded-2xl overflow-hidden bg-[#1E293B] border border-[rgba(37, 99, 255,0.2)] transition-all duration-300"
               >
                 <button
                   onClick={() => toggleAccordion(faq.id)}
                   className="w-full p-6 text-left flex items-center justify-between gap-4 hover:bg-zinc-900/60 transition-colors"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="w-2 h-2 rounded-full bg-[#D6A64B] shrink-0" />
+                    <span className="w-2 h-2 rounded-full bg-[#2563FF] shrink-0" />
                     <span className="font-bold text-white text-base sm:text-lg">
                       {faq.question}
                     </span>
                   </div>
                   <ChevronDown
-                    className={`w-5 h-5 text-[#E8C477] transition-transform duration-300 shrink-0 ${
+                    className={`w-5 h-5 text-[#06B6D4] transition-transform duration-300 shrink-0 ${
                       isOpen ? "rotate-180" : ""
                     }`}
                   />
@@ -134,7 +134,7 @@ export default function FaqClient({ initialFaqs = [] }: FaqClientProps) {
       )}
 
       {/* Need more help banner */}
-      <div className="p-8 rounded-3xl bg-[#141414] border border-[#D6A64B]/30 text-center space-y-4">
+      <div className="p-8 rounded-3xl bg-[#1E293B] border border-[#2563FF]/30 text-center space-y-4">
         <h3 className="text-xl font-bold text-white">Have a Unique Question or Requirement?</h3>
         <p className="text-xs sm:text-sm text-zinc-400 max-w-xl mx-auto">
           Our client advisory team is available to discuss custom project structures, NDAs, and
@@ -143,7 +143,7 @@ export default function FaqClient({ initialFaqs = [] }: FaqClientProps) {
         <div>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#171717] border border-[#D6A64B]/40 text-xs uppercase tracking-wider font-bold text-[#E8C477] hover:border-[#D6A64B] hover:text-white transition-all"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#1E293B] border border-[#2563FF]/40 text-xs uppercase tracking-wider font-bold text-[#06B6D4] hover:border-[#2563FF] hover:text-white transition-all"
           >
             <MessageSquare className="w-3.5 h-3.5" />
             <span>Connect with Executive Advisory</span>

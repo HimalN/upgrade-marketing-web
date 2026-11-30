@@ -98,7 +98,7 @@ export default function TestimonialsManagementPage() {
 
         <button
           onClick={handleCreateNew}
-          className="px-5 py-2.5 rounded-xl bg-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:bg-[#E8C477]"
+          className="px-5 py-2.5 rounded-xl bg-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:bg-[#06B6D4]"
         >
           <Plus className="w-4 h-4" />
           <span>Add Testimonial</span>
@@ -108,7 +108,7 @@ export default function TestimonialsManagementPage() {
       {isEditing && (
         <form
           onSubmit={handleSave}
-          className="p-6 rounded-3xl bg-[#111111] border border-[#D6A64B] space-y-4 text-xs"
+          className="p-6 rounded-3xl bg-[#1E293B] border border-[#2563FF] space-y-4 text-xs"
         >
           <div className="flex items-center justify-between pb-3 border-b border-zinc-800">
             <h3 className="font-bold text-white text-base">Testimonial Entry</h3>
@@ -131,7 +131,7 @@ export default function TestimonialsManagementPage() {
                   setCurrentTst((prev) => ({ ...prev, client_name: e.target.value }))
                 }
                 required
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
             <div>
@@ -142,7 +142,7 @@ export default function TestimonialsManagementPage() {
                 onChange={(e) =>
                   setCurrentTst((prev) => ({ ...prev, company_name: e.target.value }))
                 }
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
             <div>
@@ -153,7 +153,7 @@ export default function TestimonialsManagementPage() {
                 onChange={(e) =>
                   setCurrentTst((prev) => ({ ...prev, designation: e.target.value }))
                 }
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
           </div>
@@ -166,7 +166,7 @@ export default function TestimonialsManagementPage() {
               onChange={(e) =>
                 setCurrentTst((prev) => ({ ...prev, client_image: e.target.value }))
               }
-              className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
             />
           </div>
 
@@ -179,7 +179,7 @@ export default function TestimonialsManagementPage() {
                 setCurrentTst((prev) => ({ ...prev, feedback: e.target.value }))
               }
               required
-              className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
             />
           </div>
 
@@ -191,7 +191,7 @@ export default function TestimonialsManagementPage() {
                 onChange={(e) =>
                   setCurrentTst((prev) => ({ ...prev, rating: parseInt(e.target.value) }))
                 }
-                className="bg-[#080808] border border-zinc-800 rounded-lg px-3 py-1.5 text-white"
+                className="bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-1.5 text-white"
               >
                 <option value="5">5 Stars</option>
                 <option value="4">4 Stars</option>
@@ -206,7 +206,7 @@ export default function TestimonialsManagementPage() {
                 onChange={(e) =>
                   setCurrentTst((prev) => ({ ...prev, is_approved: e.target.checked }))
                 }
-                className="w-4 h-4 accent-[#D6A64B] rounded"
+                className="w-4 h-4 accent-[#2563FF] rounded"
               />
               <span className="font-semibold text-white">Approved for Public Display</span>
             </label>
@@ -222,7 +222,7 @@ export default function TestimonialsManagementPage() {
             </button>
             <button
               type="submit"
-              className="px-5 py-2 rounded-lg bg-[#D6A64B] text-[#080808] font-bold"
+              className="px-5 py-2 rounded-lg bg-[#2563FF] text-white font-bold"
             >
               Save Testimonial
             </button>
@@ -235,7 +235,7 @@ export default function TestimonialsManagementPage() {
         {testimonials.map((tst) => (
           <div
             key={tst.id}
-            className="p-6 rounded-2xl bg-[#111111] border border-zinc-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+            className="p-6 rounded-2xl bg-[#1E293B] border border-zinc-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
           >
             <div className="flex items-start gap-4">
               <div className="relative w-12 h-12 rounded-full overflow-hidden shrink-0 border border-zinc-800">
@@ -245,9 +245,9 @@ export default function TestimonialsManagementPage() {
                 <div className="flex items-center gap-2">
                   <h4 className="font-bold text-white text-sm">{tst.client_name}</h4>
                   <span className="text-xs text-zinc-400">({tst.company_name})</span>
-                  <div className="flex items-center gap-0.5 text-[#D6A64B]">
+                  <div className="flex items-center gap-0.5 text-[#2563FF]">
                     {[...Array(tst.rating || 5)].map((_, i) => (
-                      <Star key={i} className="w-3 h-3 fill-[#D6A64B]" />
+                      <Star key={i} className="w-3 h-3 fill-[#2563FF]" />
                     ))}
                   </div>
                 </div>
@@ -258,7 +258,7 @@ export default function TestimonialsManagementPage() {
             <div className="flex items-center space-x-2 shrink-0">
               <button
                 onClick={() => handleEdit(tst)}
-                className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#D6A64B] text-zinc-300 hover:text-black"
+                className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#2563FF] text-zinc-300 hover:text-black"
               >
                 <Edit2 className="w-3.5 h-3.5" />
               </button>

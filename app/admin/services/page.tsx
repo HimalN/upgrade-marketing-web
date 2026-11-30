@@ -147,7 +147,7 @@ export default function ServicesManagementPage() {
 
         <button
           onClick={handleCreateNew}
-          className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#D6A64B] via-[#E8C477] to-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:shadow-xl transition-all"
+          className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#2563FF] via-[#06B6D4] to-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:shadow-xl transition-all"
         >
           <Plus className="w-4 h-4" />
           <span>Create New Service</span>
@@ -156,7 +156,7 @@ export default function ServicesManagementPage() {
 
       {/* Editor Modal / Drawer */}
       {isEditing && (
-        <div className="p-8 rounded-3xl bg-[#111111] border-2 border-[#D6A64B] shadow-2xl space-y-6">
+        <div className="p-8 rounded-3xl bg-[#1E293B] border-2 border-[#2563FF] shadow-2xl space-y-6">
           <div className="flex items-center justify-between pb-4 border-b border-zinc-800">
             <h2 className="text-xl font-bold text-white">
               {currentService.id ? "Edit Service" : "Create New Agency Service"}
@@ -173,7 +173,7 @@ export default function ServicesManagementPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label className="font-semibold text-zinc-300 block mb-1">
-                  Service Title <span className="text-[#D6A64B]">*</span>
+                  Service Title <span className="text-[#2563FF]">*</span>
                 </label>
                 <input
                   type="text"
@@ -187,7 +187,7 @@ export default function ServicesManagementPage() {
                   }
                   required
                   placeholder="e.g. Branding & Visual Identity"
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
 
@@ -203,7 +203,7 @@ export default function ServicesManagementPage() {
                   }
                   required
                   placeholder="e.g. branding-and-visual-identity"
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
             </div>
@@ -216,7 +216,7 @@ export default function ServicesManagementPage() {
                   onChange={(e) =>
                     setCurrentService((prev) => ({ ...prev, icon_name: e.target.value }))
                   }
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 >
                   <option value="Crown">Crown (Luxury Branding)</option>
                   <option value="Palette">Palette (Graphic & Packaging)</option>
@@ -238,7 +238,7 @@ export default function ServicesManagementPage() {
                     setCurrentService((prev) => ({ ...prev, starting_price: e.target.value }))
                   }
                   placeholder="e.g. $1,800 or $1,500/mo"
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
 
@@ -253,7 +253,7 @@ export default function ServicesManagementPage() {
                       display_order: parseInt(e.target.value) || 1,
                     }))
                   }
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
             </div>
@@ -267,7 +267,7 @@ export default function ServicesManagementPage() {
                   setCurrentService((prev) => ({ ...prev, cover_image: e.target.value }))
                 }
                 placeholder="https://images.unsplash.com/..."
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
 
@@ -280,7 +280,7 @@ export default function ServicesManagementPage() {
                   setCurrentService((prev) => ({ ...prev, short_description: e.target.value }))
                 }
                 placeholder="Concise overview for cards and meta tags..."
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
 
@@ -293,7 +293,7 @@ export default function ServicesManagementPage() {
                   setCurrentService((prev) => ({ ...prev, full_description: e.target.value }))
                 }
                 placeholder="In-depth methodology for the dedicated service page..."
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
 
@@ -307,7 +307,7 @@ export default function ServicesManagementPage() {
                   value={featuresText}
                   onChange={(e) => setFeaturesText(e.target.value)}
                   placeholder="Primary Logo Architecture&#10;Brand Bible Documentation&#10;Stationery Suite"
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
 
@@ -320,7 +320,7 @@ export default function ServicesManagementPage() {
                   value={benefitsText}
                   onChange={(e) => setBenefitsText(e.target.value)}
                   placeholder="Command Premium Pricing&#10;300% Higher Conversions"
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
             </div>
@@ -333,7 +333,7 @@ export default function ServicesManagementPage() {
                   onChange={(e) =>
                     setCurrentService((prev) => ({ ...prev, is_featured: e.target.checked }))
                   }
-                  className="w-4 h-4 accent-[#D6A64B] rounded"
+                  className="w-4 h-4 accent-[#2563FF] rounded"
                 />
                 <span className="font-semibold text-white">Feature on Homepage</span>
               </label>
@@ -345,7 +345,7 @@ export default function ServicesManagementPage() {
                   onChange={(e) =>
                     setCurrentService((prev) => ({ ...prev, is_published: e.target.checked }))
                   }
-                  className="w-4 h-4 accent-[#D6A64B] rounded"
+                  className="w-4 h-4 accent-[#2563FF] rounded"
                 />
                 <span className="font-semibold text-white">Published & Visible</span>
               </label>
@@ -361,7 +361,7 @@ export default function ServicesManagementPage() {
               </button>
               <button
                 type="submit"
-                className="px-6 py-2.5 rounded-xl bg-[#D6A64B] text-[#080808] font-bold uppercase tracking-wider hover:bg-[#E8C477]"
+                className="px-6 py-2.5 rounded-xl bg-[#2563FF] text-white font-bold uppercase tracking-wider hover:bg-[#06B6D4]"
               >
                 Save Service
               </button>
@@ -371,16 +371,16 @@ export default function ServicesManagementPage() {
       )}
 
       {/* Services Table List */}
-      <div className="p-6 sm:p-8 rounded-3xl bg-[#111111] border border-zinc-800 space-y-4">
+      <div className="p-6 sm:p-8 rounded-3xl bg-[#1E293B] border border-zinc-800 space-y-4">
         {isLoading ? (
           <div className="py-16 text-center">
-            <RefreshCw className="w-8 h-8 text-[#D6A64B] animate-spin mx-auto mb-2" />
+            <RefreshCw className="w-8 h-8 text-[#2563FF] animate-spin mx-auto mb-2" />
             <p className="text-xs text-zinc-400">Loading services...</p>
           </div>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs">
-              <thead className="bg-[#171717] text-zinc-400 uppercase tracking-wider border-b border-zinc-800">
+              <thead className="bg-[#1E293B] text-zinc-400 uppercase tracking-wider border-b border-zinc-800">
                 <tr>
                   <th className="py-3 px-4">Service</th>
                   <th className="py-3 px-4">Slug</th>
@@ -409,11 +409,11 @@ export default function ServicesManagementPage() {
                       </div>
                     </td>
                     <td className="py-3 px-4 font-mono text-zinc-400">/services/{service.slug}</td>
-                    <td className="py-3 px-4 text-[#E8C477] font-semibold">{service.starting_price || "Bespoke"}</td>
+                    <td className="py-3 px-4 text-[#06B6D4] font-semibold">{service.starting_price || "Bespoke"}</td>
                     <td className="py-3 px-4">
                       {service.is_featured ? (
-                        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[#D6A64B] bg-[#D6A64B]/10 px-2 py-0.5 rounded border border-[#D6A64B]/30">
-                          <Star className="w-3 h-3 fill-[#D6A64B]" />
+                        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[#2563FF] bg-[#2563FF]/10 px-2 py-0.5 rounded border border-[#2563FF]/30">
+                          <Star className="w-3 h-3 fill-[#2563FF]" />
                           <span>Featured</span>
                         </span>
                       ) : (
@@ -434,7 +434,7 @@ export default function ServicesManagementPage() {
                     <td className="py-3 px-4 text-right space-x-2">
                       <button
                         onClick={() => handleEdit(service)}
-                        className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#D6A64B] text-zinc-300 hover:text-[#080808] transition-colors"
+                        className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#2563FF] text-zinc-300 hover:text-white transition-colors"
                         title="Edit Service"
                       >
                         <Edit2 className="w-3.5 h-3.5" />

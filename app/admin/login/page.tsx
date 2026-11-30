@@ -40,30 +40,30 @@ export default function AdminLoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#080808] flex items-center justify-center p-4 relative overflow-hidden">
+    <div className="min-h-screen bg-[#0B1026] flex items-center justify-center p-4 relative overflow-hidden">
       {/* Background radial gold glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#D6A64B]/10 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#2563FF]/10 rounded-full blur-[140px] pointer-events-none" />
 
       <div className="max-w-md w-full relative z-10 space-y-8">
         {/* Brand Logo & Title */}
         <div className="text-center space-y-3">
           <Link href="/" className="inline-block group">
-            <div className="relative w-16 h-16 rounded-2xl overflow-hidden border-2 border-[#D6A64B]/50 shadow-[0_0_30px_rgba(214,166,75,0.3)] mx-auto group-hover:border-[#E8C477] transition-all">
+            <div className="relative w-16 h-16 rounded-2xl overflow-hidden border-2 border-[#2563FF]/50 shadow-[0_0_30px_rgba(37, 99, 255,0.3)] mx-auto group-hover:border-[#06B6D4] transition-all">
               <Image src="/images/logo.png" alt="Upgrade Logo" fill sizes="64px" className="object-cover" priority />
             </div>
           </Link>
 
           <div>
             <h1 className="text-2xl font-black text-white tracking-tight">UPGRADE CMS PORTAL</h1>
-            <p className="text-xs text-[#D6A64B] uppercase tracking-widest font-bold mt-1">
+            <p className="text-xs text-[#2563FF] uppercase tracking-widest font-bold mt-1">
               Administrative Control Center
             </p>
           </div>
         </div>
 
         {/* Demo Credentials Alert Pill */}
-        <div className="p-4 rounded-2xl bg-[#141414] border border-[#D6A64B]/30 space-y-2">
-          <div className="flex items-center gap-2 text-xs font-bold text-[#E8C477]">
+        <div className="p-4 rounded-2xl bg-[#1E293B] border border-[#2563FF]/30 space-y-2">
+          <div className="flex items-center gap-2 text-xs font-bold text-[#06B6D4]">
             <KeyRound className="w-4 h-4" />
             <span>Pre-Configured Master Credentials:</span>
           </div>
@@ -74,7 +74,7 @@ export default function AdminLoginPage() {
         </div>
 
         {/* Login Form Card */}
-        <div className="p-8 rounded-3xl bg-[#111111] border border-[rgba(214,166,75,0.25)] shadow-2xl space-y-6">
+        <div className="p-8 rounded-3xl bg-[#1E293B] border border-[rgba(37, 99, 255,0.25)] shadow-2xl space-y-6">
           <form onSubmit={handleSubmit} className="space-y-5">
             <div className="space-y-2">
               <label className="text-xs font-semibold text-zinc-300 uppercase tracking-wider">
@@ -88,7 +88,7 @@ export default function AdminLoginPage() {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="admin@upgrademarketing.agency"
                   required
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl pl-10 pr-4 py-3 text-sm text-white focus:outline-none focus:border-[#D6A64B] transition-colors"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl pl-10 pr-4 py-3 text-sm text-white focus:outline-none focus:border-[#2563FF] transition-colors"
                 />
               </div>
             </div>
@@ -107,7 +107,7 @@ export default function AdminLoginPage() {
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="••••••••••••"
                   required
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl pl-10 pr-4 py-3 text-sm text-white focus:outline-none focus:border-[#D6A64B] transition-colors"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl pl-10 pr-4 py-3 text-sm text-white focus:outline-none focus:border-[#2563FF] transition-colors"
                 />
               </div>
             </div>
@@ -115,7 +115,7 @@ export default function AdminLoginPage() {
             <button
               type="submit"
               disabled={isLoading}
-              className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#F5DFA9] via-[#D6A64B] to-[#99732B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_25px_rgba(214,166,75,0.3)] hover:shadow-[0_0_35px_rgba(214,166,75,0.5)] transition-all disabled:opacity-50"
+              className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#2563FF] via-[#06B6D4] to-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_25px_rgba(37, 99, 255,0.3)] hover:shadow-[0_0_35px_rgba(37, 99, 255,0.5)] transition-all disabled:opacity-50"
             >
               <span>{isLoading ? "Authenticating Master Session..." : "Authorize & Enter Console"}</span>
               <ArrowRight className="w-4 h-4" />
@@ -134,7 +134,7 @@ export default function AdminLoginPage() {
 
         {/* Security watermark */}
         <div className="flex items-center justify-center gap-2 text-xs text-zinc-600">
-          <ShieldCheck className="w-4 h-4 text-[#D6A64B]" />
+          <ShieldCheck className="w-4 h-4 text-[#2563FF]" />
           <span>Encrypted Session • Role-Based Access Control</span>
         </div>
       </div>

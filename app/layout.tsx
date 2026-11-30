@@ -52,12 +52,12 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
           rel="stylesheet"
         />
       </head>
       <body
-        className="min-h-full flex flex-col bg-[#080808] text-[#FFFFFF] selection:bg-[#D6A64B] selection:text-[#080808] font-sans"
+        className="min-h-full flex flex-col bg-[#0B1026] text-[#FFFFFF] selection:bg-[#2563FF] selection:text-[#FFFFFF] font-sans"
         suppressHydrationWarning
       >
         {children}
@@ -66,8 +66,8 @@ export default function RootLayout({
           theme="dark"
           toastOptions={{
             style: {
-              background: "#171717",
-              border: "1px solid rgba(214, 166, 75, 0.3)",
+              background: "#1E293B",
+              border: "1px solid rgba(6, 182, 212, 0.35)",
               color: "#FFFFFF",
             },
           }}

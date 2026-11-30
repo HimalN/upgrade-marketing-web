@@ -94,7 +94,7 @@ export default function WebsiteContentManagementPage() {
   if (isLoading) {
     return (
       <div className="py-24 text-center">
-        <RefreshCw className="w-8 h-8 text-[#D6A64B] animate-spin mx-auto mb-2" />
+        <RefreshCw className="w-8 h-8 text-[#2563FF] animate-spin mx-auto mb-2" />
         <p className="text-sm text-zinc-400">Loading website CMS sections...</p>
       </div>
     );
@@ -115,10 +115,10 @@ export default function WebsiteContentManagementPage() {
       </div>
 
       {/* 1. Hero Section CMS */}
-      <div className="p-8 rounded-3xl bg-[#111111] border border-[rgba(214,166,75,0.22)] shadow-xl space-y-6">
+      <div className="p-8 rounded-3xl bg-[#1E293B] border border-[rgba(37, 99, 255,0.22)] shadow-xl space-y-6">
         <div className="flex items-center justify-between pb-4 border-b border-zinc-800">
           <div>
-            <span className="text-[10px] uppercase font-bold tracking-widest text-[#D6A64B]">
+            <span className="text-[10px] uppercase font-bold tracking-widest text-[#2563FF]">
               SECTION 01
             </span>
             <h2 className="text-xl font-bold text-white">Homepage Hero Banner</h2>
@@ -126,7 +126,7 @@ export default function WebsiteContentManagementPage() {
           <button
             onClick={() => saveSection("hero")}
             disabled={isSaving}
-            className="px-4 py-2 rounded-xl bg-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 hover:bg-[#E8C477] transition-all disabled:opacity-50"
+            className="px-4 py-2 rounded-xl bg-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 hover:bg-[#06B6D4] transition-all disabled:opacity-50"
           >
             <Save className="w-4 h-4" />
             <span>Save Hero</span>
@@ -140,7 +140,7 @@ export default function WebsiteContentManagementPage() {
               type="text"
               value={hero.badge || ""}
               onChange={(e) => handleSectionChange("hero", "badge", e.target.value)}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
 
@@ -152,7 +152,7 @@ export default function WebsiteContentManagementPage() {
               rows={2}
               value={hero.title || ""}
               onChange={(e) => handleSectionChange("hero", "title", e.target.value)}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
 
@@ -162,7 +162,7 @@ export default function WebsiteContentManagementPage() {
               rows={3}
               value={hero.subtitle || ""}
               onChange={(e) => handleSectionChange("hero", "subtitle", e.target.value)}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
 
@@ -173,7 +173,7 @@ export default function WebsiteContentManagementPage() {
                 type="text"
                 value={hero.cta_text || ""}
                 onChange={(e) => handleSectionChange("hero", "cta_text", e.target.value)}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
             <div>
@@ -182,7 +182,7 @@ export default function WebsiteContentManagementPage() {
                 type="text"
                 value={hero.cta_link || ""}
                 onChange={(e) => handleSectionChange("hero", "cta_link", e.target.value)}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
           </div>
@@ -190,10 +190,10 @@ export default function WebsiteContentManagementPage() {
       </div>
 
       {/* 2. About Us Section CMS */}
-      <div className="p-8 rounded-3xl bg-[#111111] border border-[rgba(214,166,75,0.22)] shadow-xl space-y-6">
+      <div className="p-8 rounded-3xl bg-[#1E293B] border border-[rgba(37, 99, 255,0.22)] shadow-xl space-y-6">
         <div className="flex items-center justify-between pb-4 border-b border-zinc-800">
           <div>
-            <span className="text-[10px] uppercase font-bold tracking-widest text-[#D6A64B]">
+            <span className="text-[10px] uppercase font-bold tracking-widest text-[#2563FF]">
               SECTION 02
             </span>
             <h2 className="text-xl font-bold text-white">About Us & Agency Philosophy</h2>
@@ -201,7 +201,7 @@ export default function WebsiteContentManagementPage() {
           <button
             onClick={() => saveSection("about")}
             disabled={isSaving}
-            className="px-4 py-2 rounded-xl bg-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 hover:bg-[#E8C477] transition-all disabled:opacity-50"
+            className="px-4 py-2 rounded-xl bg-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 hover:bg-[#06B6D4] transition-all disabled:opacity-50"
           >
             <Save className="w-4 h-4" />
             <span>Save About</span>
@@ -215,7 +215,7 @@ export default function WebsiteContentManagementPage() {
               type="text"
               value={about.title || ""}
               onChange={(e) => handleSectionChange("about", "title", e.target.value)}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
 
@@ -225,7 +225,7 @@ export default function WebsiteContentManagementPage() {
               type="text"
               value={about.subtitle || ""}
               onChange={(e) => handleSectionChange("about", "subtitle", e.target.value)}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
 
@@ -235,7 +235,7 @@ export default function WebsiteContentManagementPage() {
               rows={4}
               value={about.description || ""}
               onChange={(e) => handleSectionChange("about", "description", e.target.value)}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
 
@@ -245,16 +245,16 @@ export default function WebsiteContentManagementPage() {
               type="text"
               value={about.image_url || ""}
               onChange={(e) => handleSectionChange("about", "image_url", e.target.value)}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
         </div>
       </div>
 
       {/* 3. Dynamic Homepage Statistics CMS */}
-      <div className="p-8 rounded-3xl bg-[#111111] border border-[rgba(214,166,75,0.22)] shadow-xl space-y-6">
+      <div className="p-8 rounded-3xl bg-[#1E293B] border border-[rgba(37, 99, 255,0.22)] shadow-xl space-y-6">
         <div className="pb-4 border-b border-zinc-800">
-          <span className="text-[10px] uppercase font-bold tracking-widest text-[#D6A64B]">
+          <span className="text-[10px] uppercase font-bold tracking-widest text-[#2563FF]">
             SECTION 03
           </span>
           <h2 className="text-xl font-bold text-white">Animated Agency Statistics</h2>
@@ -267,13 +267,13 @@ export default function WebsiteContentManagementPage() {
           {statistics.map((stat) => (
             <div
               key={stat.id}
-              className="p-5 rounded-2xl bg-[#080808] border border-zinc-800 space-y-3"
+              className="p-5 rounded-2xl bg-[#0B1026] border border-zinc-800 space-y-3"
             >
               <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-[#E8C477]">{stat.label}</span>
+                <span className="text-xs font-bold text-[#06B6D4]">{stat.label}</span>
                 <button
                   onClick={() => saveStat(stat)}
-                  className="px-3 py-1 rounded-lg bg-[#D6A64B]/20 hover:bg-[#D6A64B] text-[#D6A64B] hover:text-[#080808] text-[10px] font-bold transition-colors"
+                  className="px-3 py-1 rounded-lg bg-[#2563FF]/20 hover:bg-[#2563FF] text-[#2563FF] hover:text-white text-[10px] font-bold transition-colors"
                 >
                   Save
                 </button>
@@ -286,7 +286,7 @@ export default function WebsiteContentManagementPage() {
                     type="text"
                     value={stat.value}
                     onChange={(e) => handleStatChange(stat.id, "value", e.target.value)}
-                    className="w-full bg-[#111111] border border-zinc-700 rounded-lg px-2.5 py-1.5 text-white"
+                    className="w-full bg-[#1E293B] border border-zinc-700 rounded-lg px-2.5 py-1.5 text-white"
                   />
                 </div>
                 <div>
@@ -295,7 +295,7 @@ export default function WebsiteContentManagementPage() {
                     type="text"
                     value={stat.label}
                     onChange={(e) => handleStatChange(stat.id, "label", e.target.value)}
-                    className="w-full bg-[#111111] border border-zinc-700 rounded-lg px-2.5 py-1.5 text-white"
+                    className="w-full bg-[#1E293B] border border-zinc-700 rounded-lg px-2.5 py-1.5 text-white"
                   />
                 </div>
               </div>

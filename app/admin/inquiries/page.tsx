@@ -156,15 +156,15 @@ export default function InquiriesManagementPage() {
 
         <button
           onClick={exportCSV}
-          className="px-5 py-2.5 rounded-xl bg-[#171717] border border-[#D6A64B]/40 hover:border-[#D6A64B] text-white text-xs font-bold uppercase tracking-wider flex items-center gap-2 transition-colors"
+          className="px-5 py-2.5 rounded-xl bg-[#1E293B] border border-[#2563FF]/40 hover:border-[#2563FF] text-white text-xs font-bold uppercase tracking-wider flex items-center gap-2 transition-colors"
         >
-          <Download className="w-4 h-4 text-[#D6A64B]" />
+          <Download className="w-4 h-4 text-[#2563FF]" />
           <span>Export CSV</span>
         </button>
       </div>
 
       {/* Filter and Search Bar */}
-      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 p-6 rounded-2xl bg-[#111111] border border-zinc-800">
+      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 p-6 rounded-2xl bg-[#1E293B] border border-zinc-800">
         <div className="flex flex-wrap items-center gap-2">
           {["All", ...STATUS_OPTIONS].map((status) => (
             <button
@@ -172,8 +172,8 @@ export default function InquiriesManagementPage() {
               onClick={() => setStatusFilter(status)}
               className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all ${
                 statusFilter === status
-                  ? "bg-[#D6A64B] text-[#080808]"
-                  : "bg-[#171717] text-zinc-400 hover:text-white"
+                  ? "bg-[#2563FF] text-white"
+                  : "bg-[#1E293B] text-zinc-400 hover:text-white"
               }`}
             >
               {status}
@@ -188,17 +188,17 @@ export default function InquiriesManagementPage() {
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search inquiries..."
-            className="w-full bg-[#080808] border border-zinc-800 rounded-full pl-10 pr-4 py-2 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-[#D6A64B]"
+            className="w-full bg-[#0B1026] border border-zinc-800 rounded-full pl-10 pr-4 py-2 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-[#2563FF]"
           />
         </div>
       </div>
 
       {/* Detail Drawer / Modal */}
       {selectedInquiry && (
-        <div className="p-8 rounded-3xl bg-[#111111] border-2 border-[#D6A64B] shadow-2xl space-y-6">
+        <div className="p-8 rounded-3xl bg-[#1E293B] border-2 border-[#2563FF] shadow-2xl space-y-6">
           <div className="flex items-center justify-between pb-4 border-b border-zinc-800">
             <div>
-              <span className="text-[10px] uppercase font-bold text-[#D6A64B]">
+              <span className="text-[10px] uppercase font-bold text-[#2563FF]">
                 INQUIRY DOSSIER
               </span>
               <h2 className="text-xl font-bold text-white">{selectedInquiry.full_name}</h2>
@@ -212,40 +212,40 @@ export default function InquiriesManagementPage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
-            <div className="p-4 rounded-xl bg-[#080808] border border-zinc-800 space-y-1">
+            <div className="p-4 rounded-xl bg-[#0B1026] border border-zinc-800 space-y-1">
               <span className="text-zinc-500 font-semibold">Corporate Email</span>
               <p className="text-white font-medium flex items-center gap-1.5">
-                <Mail className="w-3.5 h-3.5 text-[#D6A64B]" />
+                <Mail className="w-3.5 h-3.5 text-[#2563FF]" />
                 <a href={`mailto:${selectedInquiry.email}`} className="hover:underline">
                   {selectedInquiry.email}
                 </a>
               </p>
             </div>
 
-            <div className="p-4 rounded-xl bg-[#080808] border border-zinc-800 space-y-1">
+            <div className="p-4 rounded-xl bg-[#0B1026] border border-zinc-800 space-y-1">
               <span className="text-zinc-500 font-semibold">Phone / WhatsApp</span>
               <p className="text-white font-medium flex items-center gap-1.5">
-                <Phone className="w-3.5 h-3.5 text-[#D6A64B]" />
+                <Phone className="w-3.5 h-3.5 text-[#2563FF]" />
                 <span>{selectedInquiry.phone_number || "Not provided"}</span>
               </p>
             </div>
 
-            <div className="p-4 rounded-xl bg-[#080808] border border-zinc-800 space-y-1">
+            <div className="p-4 rounded-xl bg-[#0B1026] border border-zinc-800 space-y-1">
               <span className="text-zinc-500 font-semibold">Company</span>
               <p className="text-white font-medium flex items-center gap-1.5">
-                <Building2 className="w-3.5 h-3.5 text-[#D6A64B]" />
+                <Building2 className="w-3.5 h-3.5 text-[#2563FF]" />
                 <span>{selectedInquiry.company_name || "Confidential"}</span>
               </p>
             </div>
 
-            <div className="p-4 rounded-xl bg-[#080808] border border-zinc-800 space-y-1">
+            <div className="p-4 rounded-xl bg-[#0B1026] border border-zinc-800 space-y-1">
               <span className="text-zinc-500 font-semibold">Current Pipeline Status</span>
               <select
                 value={selectedInquiry.status}
                 onChange={(e) =>
                   handleStatusChange(selectedInquiry.id, e.target.value as InquiryStatus)
                 }
-                className="w-full bg-[#111111] border border-[#D6A64B]/40 rounded-lg px-2 py-1 text-xs text-[#E8C477] font-bold"
+                className="w-full bg-[#1E293B] border border-[#2563FF]/40 rounded-lg px-2 py-1 text-xs text-[#06B6D4] font-bold"
               >
                 {STATUS_OPTIONS.map((st) => (
                   <option key={st} value={st}>
@@ -256,9 +256,9 @@ export default function InquiriesManagementPage() {
             </div>
           </div>
 
-          <div className="p-6 rounded-2xl bg-[#080808] border border-zinc-800 space-y-2 text-xs">
+          <div className="p-6 rounded-2xl bg-[#0B1026] border border-zinc-800 space-y-2 text-xs">
             <div className="flex items-center justify-between pb-2 border-b border-zinc-800 text-zinc-400">
-              <span className="text-[#E8C477] font-bold">
+              <span className="text-[#06B6D4] font-bold">
                 Interested in: {selectedInquiry.service_interested}
               </span>
               <span>Budget Bracket: {selectedInquiry.estimated_budget || "Undisclosed"}</span>
@@ -278,7 +278,7 @@ export default function InquiriesManagementPage() {
             </button>
             <a
               href={`mailto:${selectedInquiry.email}?subject=Regarding Your Inquiry with Upgrade Marketing Agency`}
-              className="px-5 py-2.5 rounded-xl bg-[#D6A64B] text-[#080808] text-xs font-bold uppercase tracking-wider flex items-center gap-1.5"
+              className="px-5 py-2.5 rounded-xl bg-[#2563FF] text-white text-xs font-bold uppercase tracking-wider flex items-center gap-1.5"
             >
               <Mail className="w-3.5 h-3.5" />
               <span>Reply via Email</span>
@@ -288,15 +288,15 @@ export default function InquiriesManagementPage() {
       )}
 
       {/* Inquiries Table */}
-      <div className="p-6 sm:p-8 rounded-3xl bg-[#111111] border border-zinc-800">
+      <div className="p-6 sm:p-8 rounded-3xl bg-[#1E293B] border border-zinc-800">
         {isLoading ? (
           <div className="py-16 text-center">
-            <RefreshCw className="w-8 h-8 text-[#D6A64B] animate-spin mx-auto mb-2" />
+            <RefreshCw className="w-8 h-8 text-[#2563FF] animate-spin mx-auto mb-2" />
           </div>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs">
-              <thead className="bg-[#171717] text-zinc-400 uppercase tracking-wider border-b border-zinc-800">
+              <thead className="bg-[#1E293B] text-zinc-400 uppercase tracking-wider border-b border-zinc-800">
                 <tr>
                   <th className="py-3 px-4">Client</th>
                   <th className="py-3 px-4">Contact</th>
@@ -322,7 +322,7 @@ export default function InquiriesManagementPage() {
                         <span className="block text-[10px] text-zinc-500">{inq.phone_number}</span>
                       )}
                     </td>
-                    <td className="py-3 px-4 text-[#E8C477]">{inq.service_interested}</td>
+                    <td className="py-3 px-4 text-[#06B6D4]">{inq.service_interested}</td>
                     <td className="py-3 px-4">{inq.estimated_budget || "—"}</td>
                     <td className="py-3 px-4">
                       <select
@@ -330,7 +330,7 @@ export default function InquiriesManagementPage() {
                         onChange={(e) =>
                           handleStatusChange(inq.id, e.target.value as InquiryStatus)
                         }
-                        className="bg-[#080808] border border-zinc-800 rounded px-2 py-1 text-[11px] text-[#E8C477] font-semibold"
+                        className="bg-[#0B1026] border border-zinc-800 rounded px-2 py-1 text-[11px] text-[#06B6D4] font-semibold"
                       >
                         {STATUS_OPTIONS.map((st) => (
                           <option key={st} value={st}>
@@ -343,7 +343,7 @@ export default function InquiriesManagementPage() {
                     <td className="py-3 px-4 text-right space-x-2">
                       <button
                         onClick={() => setSelectedInquiry(inq)}
-                        className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#D6A64B] text-zinc-300 hover:text-black"
+                        className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#2563FF] text-zinc-300 hover:text-black"
                         title="View Full Brief"
                       >
                         <Eye className="w-3.5 h-3.5" />

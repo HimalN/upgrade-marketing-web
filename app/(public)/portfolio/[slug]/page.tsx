@@ -46,12 +46,12 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
     .slice(0, 3);
 
   return (
-    <div className="pt-28 pb-16 bg-[#080808]">
+    <div className="pt-28 pb-16 bg-[#0B1026]">
       {/* Back button */}
       <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 py-6">
         <Link
           href="/portfolio"
-          className="inline-flex items-center gap-2 text-xs uppercase tracking-wider text-zinc-400 hover:text-[#E8C477] transition-colors"
+          className="inline-flex items-center gap-2 text-xs uppercase tracking-wider text-zinc-400 hover:text-[#06B6D4] transition-colors"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Back to Portfolio Archive</span>
@@ -62,9 +62,9 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
       <section className="py-10">
         <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 space-y-8">
           <div className="space-y-4 max-w-4xl">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#171717] border border-[#D6A64B]/35">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#D6A64B]" />
-              <span className="text-[11px] font-bold tracking-widest text-[#E8C477] uppercase">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#1E293B] border border-[#2563FF]/35">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#2563FF]" />
+              <span className="text-[11px] font-bold tracking-widest text-[#06B6D4] uppercase">
                 {project.category_name || "Case Study"}
               </span>
             </div>
@@ -79,7 +79,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
           </div>
 
           {/* Project Meta Bar */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 p-6 rounded-2xl bg-[#111111] border border-[rgba(214,166,75,0.22)]">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 p-6 rounded-2xl bg-[#1E293B] border border-[rgba(37, 99, 255,0.22)]">
             <div>
               <span className="text-[10px] font-bold uppercase tracking-wider text-zinc-500 block">
                 Client
@@ -92,7 +92,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
               <span className="text-[10px] font-bold uppercase tracking-wider text-zinc-500 block">
                 Discipline
               </span>
-              <span className="text-sm font-semibold text-[#E8C477] mt-1 block">
+              <span className="text-sm font-semibold text-[#06B6D4] mt-1 block">
                 {project.category_name || "Branding & Web"}
               </span>
             </div>
@@ -113,7 +113,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                   href={project.live_url}
                   target="_blank"
                   rel="noreferrer"
-                  className="text-sm font-semibold text-[#D6A64B] hover:underline mt-1 inline-flex items-center gap-1"
+                  className="text-sm font-semibold text-[#2563FF] hover:underline mt-1 inline-flex items-center gap-1"
                 >
                   <span>Visit Platform</span>
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -125,7 +125,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
           </div>
 
           {/* Main Cover Image */}
-          <div className="relative aspect-[16/9] w-full rounded-3xl overflow-hidden border border-[#D6A64B]/30 shadow-2xl">
+          <div className="relative aspect-[16/9] w-full rounded-3xl overflow-hidden border border-[#2563FF]/30 shadow-2xl">
             <Image
               src={project.cover_image}
               alt={project.title}
@@ -139,7 +139,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
       </section>
 
       {/* Case Study In-Depth Section: Objectives, Approach, Results */}
-      <section className="py-20 border-t border-zinc-800/80 bg-[#0c0c0c]">
+      <section className="py-20 border-t border-zinc-800/80 bg-[#0B1026]">
         <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             {/* Story & Background (Span 7) */}
@@ -153,8 +153,8 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
 
               {/* Objectives */}
               {project.objectives && (
-                <div className="p-8 rounded-3xl bg-[#141414] border border-zinc-800 space-y-4">
-                  <div className="flex items-center gap-3 text-[#E8C477]">
+                <div className="p-8 rounded-3xl bg-[#1E293B] border border-zinc-800 space-y-4">
+                  <div className="flex items-center gap-3 text-[#06B6D4]">
                     <Target className="w-6 h-6" />
                     <h3 className="text-xl font-bold text-white">Strategic Objectives</h3>
                   </div>
@@ -164,8 +164,8 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
 
               {/* Creative Approach */}
               {project.approach && (
-                <div className="p-8 rounded-3xl bg-[#141414] border border-zinc-800 space-y-4">
-                  <div className="flex items-center gap-3 text-[#E8C477]">
+                <div className="p-8 rounded-3xl bg-[#1E293B] border border-zinc-800 space-y-4">
+                  <div className="flex items-center gap-3 text-[#06B6D4]">
                     <Compass className="w-6 h-6" />
                     <h3 className="text-xl font-bold text-white">Creative & Technical Approach</h3>
                   </div>
@@ -175,8 +175,8 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
 
               {/* Final Results */}
               {project.results && (
-                <div className="p-8 rounded-3xl bg-[#171510] border border-[#D6A64B]/50 shadow-[0_0_30px_rgba(214,166,75,0.15)] space-y-4">
-                  <div className="flex items-center gap-3 text-[#D6A64B]">
+                <div className="p-8 rounded-3xl bg-[#171510] border border-[#2563FF]/50 shadow-[0_0_30px_rgba(37, 99, 255,0.15)] space-y-4">
+                  <div className="flex items-center gap-3 text-[#2563FF]">
                     <Trophy className="w-6 h-6" />
                     <h3 className="text-xl font-bold text-white">Commercial Results & Impact</h3>
                   </div>
@@ -189,8 +189,8 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
 
             {/* Sidebar Sticky CTA (Span 5) */}
             <div className="lg:col-span-5">
-              <div className="sticky top-28 p-8 rounded-3xl bg-[#111111] border border-[#D6A64B]/40 shadow-2xl space-y-6">
-                <span className="text-[10px] uppercase tracking-widest font-bold text-[#D6A64B]">
+              <div className="sticky top-28 p-8 rounded-3xl bg-[#1E293B] border border-[#2563FF]/40 shadow-2xl space-y-6">
+                <span className="text-[10px] uppercase tracking-widest font-bold text-[#2563FF]">
                   INSPIRED BY THIS WORK?
                 </span>
                 <h3 className="text-2xl font-black text-white">Start a Similar Project</h3>
@@ -206,7 +206,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                   </div>
                   <div className="flex items-center justify-between">
                     <span>Availability:</span>
-                    <span className="font-semibold text-[#D6A64B]">Q2 / Q3 Intake Open</span>
+                    <span className="font-semibold text-[#2563FF]">Q2 / Q3 Intake Open</span>
                   </div>
                 </div>
 
@@ -214,7 +214,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                   href={`/contact?service=${encodeURIComponent(
                     project.category_name || "Branding"
                   )}&project_reference=${encodeURIComponent(project.title)}`}
-                  className="w-full py-4 rounded-xl bg-gradient-to-r from-[#F5DFA9] via-[#D6A64B] to-[#99732B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 hover:shadow-[0_0_20px_rgba(214,166,75,0.4)] transition-all"
+                  className="w-full py-4 rounded-xl bg-gradient-to-r from-[#2563FF] via-[#06B6D4] to-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 hover:shadow-[0_0_20px_rgba(37, 99, 255,0.4)] transition-all"
                 >
                   <PhoneCall className="w-4 h-4" />
                   <span>Start a Similar Project</span>
@@ -230,7 +230,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
         <section className="py-20 border-t border-zinc-800/80">
           <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 space-y-8">
             <div>
-              <span className="text-xs font-bold uppercase tracking-widest text-[#D6A64B]">
+              <span className="text-xs font-bold uppercase tracking-widest text-[#2563FF]">
                 PRODUCTION ARTIFACTS
               </span>
               <h2 className="text-2xl sm:text-3xl font-black text-white mt-1">
@@ -264,14 +264,14 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
           <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 space-y-10">
             <div className="flex items-center justify-between">
               <div>
-                <span className="text-xs font-bold uppercase tracking-widest text-[#D6A64B]">
+                <span className="text-xs font-bold uppercase tracking-widest text-[#2563FF]">
                   MORE DISTINCTION
                 </span>
                 <h3 className="text-2xl font-black text-white mt-1">Related Client Engagements</h3>
               </div>
               <Link
                 href="/portfolio"
-                className="text-xs font-bold text-[#E8C477] hover:text-white uppercase tracking-wider flex items-center gap-1"
+                className="text-xs font-bold text-[#06B6D4] hover:text-white uppercase tracking-wider flex items-center gap-1"
               >
                 <span>View All</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -283,7 +283,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                 <Link
                   key={rel.id}
                   href={`/portfolio/${rel.slug}`}
-                  className="group rounded-2xl overflow-hidden bg-[#111111] border border-zinc-800 hover:border-[#D6A64B]/60 transition-all flex flex-col"
+                  className="group rounded-2xl overflow-hidden bg-[#1E293B] border border-zinc-800 hover:border-[#2563FF]/60 transition-all flex flex-col"
                 >
                   <div className="relative aspect-[16/10] w-full overflow-hidden">
                     <Image
@@ -295,10 +295,10 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                     />
                   </div>
                   <div className="p-6 space-y-1">
-                    <span className="text-[10px] font-bold text-[#D6A64B] uppercase tracking-wider">
+                    <span className="text-[10px] font-bold text-[#2563FF] uppercase tracking-wider">
                       {rel.client_name}
                     </span>
-                    <h4 className="text-base font-bold text-white group-hover:text-[#E8C477] transition-colors">
+                    <h4 className="text-base font-bold text-white group-hover:text-[#06B6D4] transition-colors">
                       {rel.title}
                     </h4>
                   </div>

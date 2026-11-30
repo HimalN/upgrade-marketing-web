@@ -16,14 +16,14 @@ export default async function TeamPage() {
   const team = await getTeamMembers(true);
 
   return (
-    <div className="pt-28 pb-16 bg-[#080808]">
+    <div className="pt-28 pb-16 bg-[#0B1026]">
       {/* Header */}
       <section className="py-16 sm:py-20 text-center relative overflow-hidden">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-[#D6A64B]/10 rounded-full blur-[140px] pointer-events-none" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-[#2563FF]/10 rounded-full blur-[140px] pointer-events-none" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#171717] border border-[#D6A64B]/35 shadow-lg">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#D6A64B]" />
-            <span className="text-xs font-bold tracking-widest text-[#F5DFA9] uppercase">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1E293B] border border-[#2563FF]/35 shadow-lg">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2563FF]" />
+            <span className="text-xs font-bold tracking-widest text-[#93C5FD] uppercase">
               THE COLLECTIVE MINDS
             </span>
           </div>
@@ -46,7 +46,7 @@ export default async function TeamPage() {
             {team.map((member) => (
               <div
                 key={member.id}
-                className="group rounded-3xl overflow-hidden bg-[#111111] border border-[rgba(214,166,75,0.22)] hover:border-[#D6A64B]/80 transition-all duration-300 flex flex-col hover:shadow-[0_20px_45px_-15px_rgba(214,166,75,0.25)]"
+                className="group rounded-3xl overflow-hidden bg-[#1E293B] border border-[rgba(37, 99, 255,0.22)] hover:border-[#2563FF]/80 transition-all duration-300 flex flex-col hover:shadow-[0_20px_45px_-15px_rgba(37, 99, 255,0.25)]"
               >
                 {/* Photo */}
                 <div className="relative aspect-[4/5] w-full overflow-hidden bg-zinc-900">
@@ -57,7 +57,7 @@ export default async function TeamPage() {
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover group-hover:scale-105 transition-transform duration-500 filter grayscale group-hover:grayscale-0"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#111111] via-transparent to-transparent opacity-80" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1E293B] via-transparent to-transparent opacity-80" />
 
                   {/* Social links */}
                   <div className="absolute bottom-4 left-4 right-4 flex items-center justify-center space-x-2">
@@ -66,7 +66,7 @@ export default async function TeamPage() {
                         href={member.linkedin_url}
                         target="_blank"
                         rel="noreferrer"
-                        className="w-9 h-9 rounded-full bg-[#080808]/90 border border-[#D6A64B]/40 flex items-center justify-center text-[#E8C477] hover:bg-[#D6A64B] hover:text-[#080808] transition-colors"
+                        className="w-9 h-9 rounded-full bg-[#0B1026]/90 border border-[#2563FF]/40 flex items-center justify-center text-[#06B6D4] hover:bg-[#2563FF] hover:text-white transition-colors"
                         aria-label="LinkedIn"
                       >
                         <LinkedinIcon className="w-4 h-4" />
@@ -77,7 +77,7 @@ export default async function TeamPage() {
                         href={member.twitter_url}
                         target="_blank"
                         rel="noreferrer"
-                        className="w-9 h-9 rounded-full bg-[#080808]/90 border border-[#D6A64B]/40 flex items-center justify-center text-[#E8C477] hover:bg-[#D6A64B] hover:text-[#080808] transition-colors"
+                        className="w-9 h-9 rounded-full bg-[#0B1026]/90 border border-[#2563FF]/40 flex items-center justify-center text-[#06B6D4] hover:bg-[#2563FF] hover:text-white transition-colors"
                         aria-label="Twitter"
                       >
                         <TwitterIcon className="w-4 h-4" />
@@ -88,7 +88,7 @@ export default async function TeamPage() {
                         href={member.instagram_url}
                         target="_blank"
                         rel="noreferrer"
-                        className="w-9 h-9 rounded-full bg-[#080808]/90 border border-[#D6A64B]/40 flex items-center justify-center text-[#E8C477] hover:bg-[#D6A64B] hover:text-[#080808] transition-colors"
+                        className="w-9 h-9 rounded-full bg-[#0B1026]/90 border border-[#2563FF]/40 flex items-center justify-center text-[#06B6D4] hover:bg-[#2563FF] hover:text-white transition-colors"
                         aria-label="Instagram"
                       >
                         <InstagramIcon className="w-4 h-4" />
@@ -99,7 +99,7 @@ export default async function TeamPage() {
                         href={member.github_url}
                         target="_blank"
                         rel="noreferrer"
-                        className="w-9 h-9 rounded-full bg-[#080808]/90 border border-[#D6A64B]/40 flex items-center justify-center text-[#E8C477] hover:bg-[#D6A64B] hover:text-[#080808] transition-colors"
+                        className="w-9 h-9 rounded-full bg-[#0B1026]/90 border border-[#2563FF]/40 flex items-center justify-center text-[#06B6D4] hover:bg-[#2563FF] hover:text-white transition-colors"
                         aria-label="GitHub"
                       >
                         <GithubIcon className="w-4 h-4" />
@@ -111,10 +111,10 @@ export default async function TeamPage() {
                 {/* Details */}
                 <div className="p-8 flex-1 flex flex-col justify-between space-y-4">
                   <div>
-                    <h3 className="text-xl font-bold text-white group-hover:text-[#E8C477] transition-colors">
+                    <h3 className="text-xl font-bold text-white group-hover:text-[#06B6D4] transition-colors">
                       {member.name}
                     </h3>
-                    <p className="text-xs uppercase tracking-wider text-[#D6A64B] font-semibold mt-1">
+                    <p className="text-xs uppercase tracking-wider text-[#2563FF] font-semibold mt-1">
                       {member.designation}
                     </p>
                     <p className="text-sm text-zinc-400 mt-3 leading-relaxed">{member.bio}</p>

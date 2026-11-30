@@ -52,7 +52,7 @@ export default function WebsiteSettingsPage() {
   if (isLoading) {
     return (
       <div className="py-24 text-center">
-        <RefreshCw className="w-8 h-8 text-[#D6A64B] animate-spin mx-auto mb-2" />
+        <RefreshCw className="w-8 h-8 text-[#2563FF] animate-spin mx-auto mb-2" />
         <p className="text-xs text-zinc-400">Loading settings...</p>
       </div>
     );
@@ -71,16 +71,16 @@ export default function WebsiteSettingsPage() {
         <button
           onClick={handleSave}
           disabled={isSaving}
-          className="px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#D6A64B] via-[#E8C477] to-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:shadow-xl transition-all disabled:opacity-50"
+          className="px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#2563FF] via-[#06B6D4] to-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:shadow-xl transition-all disabled:opacity-50"
         >
           <Save className="w-4 h-4" />
           <span>{isSaving ? "Saving..." : "Save Settings"}</span>
         </button>
       </div>
 
-      <form onSubmit={handleSave} className="p-8 rounded-3xl bg-[#111111] border border-zinc-800 space-y-6 text-xs">
+      <form onSubmit={handleSave} className="p-8 rounded-3xl bg-[#1E293B] border border-zinc-800 space-y-6 text-xs">
         <div className="space-y-4">
-          <h3 className="text-sm font-bold text-white border-l-2 border-[#D6A64B] pl-2.5">
+          <h3 className="text-sm font-bold text-white border-l-2 border-[#2563FF] pl-2.5">
             Agency Identity
           </h3>
 
@@ -91,7 +91,7 @@ export default function WebsiteSettingsPage() {
                 type="text"
                 value={settings.agency_name || ""}
                 onChange={(e) => setSettings((prev) => ({ ...prev, agency_name: e.target.value }))}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
             <div>
@@ -100,14 +100,14 @@ export default function WebsiteSettingsPage() {
                 type="text"
                 value={settings.tagline || ""}
                 onChange={(e) => setSettings((prev) => ({ ...prev, tagline: e.target.value }))}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
           </div>
         </div>
 
         <div className="space-y-4 pt-4 border-t border-zinc-800">
-          <h3 className="text-sm font-bold text-white border-l-2 border-[#D6A64B] pl-2.5">
+          <h3 className="text-sm font-bold text-white border-l-2 border-[#2563FF] pl-2.5">
             Communication & Contacts
           </h3>
 
@@ -118,7 +118,7 @@ export default function WebsiteSettingsPage() {
                 type="email"
                 value={settings.contact_email || ""}
                 onChange={(e) => setSettings((prev) => ({ ...prev, contact_email: e.target.value }))}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
             <div>
@@ -127,7 +127,7 @@ export default function WebsiteSettingsPage() {
                 type="text"
                 value={settings.phone_number || ""}
                 onChange={(e) => setSettings((prev) => ({ ...prev, phone_number: e.target.value }))}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
             <div>
@@ -136,7 +136,7 @@ export default function WebsiteSettingsPage() {
                 type="text"
                 value={settings.whatsapp_number || ""}
                 onChange={(e) => setSettings((prev) => ({ ...prev, whatsapp_number: e.target.value }))}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
           </div>
@@ -148,7 +148,7 @@ export default function WebsiteSettingsPage() {
                 rows={2}
                 value={settings.office_address || ""}
                 onChange={(e) => setSettings((prev) => ({ ...prev, office_address: e.target.value }))}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
             <div>
@@ -157,14 +157,14 @@ export default function WebsiteSettingsPage() {
                 rows={2}
                 value={settings.business_hours || ""}
                 onChange={(e) => setSettings((prev) => ({ ...prev, business_hours: e.target.value }))}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
           </div>
         </div>
 
         <div className="space-y-4 pt-4 border-t border-zinc-800">
-          <h3 className="text-sm font-bold text-white border-l-2 border-[#D6A64B] pl-2.5">
+          <h3 className="text-sm font-bold text-white border-l-2 border-[#2563FF] pl-2.5">
             Embeds & Footers
           </h3>
 
@@ -174,7 +174,7 @@ export default function WebsiteSettingsPage() {
               type="text"
               value={settings.google_maps_embed || ""}
               onChange={(e) => setSettings((prev) => ({ ...prev, google_maps_embed: e.target.value }))}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
 
@@ -184,7 +184,7 @@ export default function WebsiteSettingsPage() {
               type="text"
               value={settings.footer_copyright || ""}
               onChange={(e) => setSettings((prev) => ({ ...prev, footer_copyright: e.target.value }))}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
         </div>
@@ -193,7 +193,7 @@ export default function WebsiteSettingsPage() {
           <button
             type="submit"
             disabled={isSaving}
-            className="px-6 py-3 rounded-xl bg-[#D6A64B] text-[#080808] font-bold uppercase tracking-wider hover:bg-[#E8C477]"
+            className="px-6 py-3 rounded-xl bg-[#2563FF] text-white font-bold uppercase tracking-wider hover:bg-[#06B6D4]"
           >
             {isSaving ? "Saving Changes..." : "Save Settings"}
           </button>

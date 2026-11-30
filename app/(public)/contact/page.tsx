@@ -12,14 +12,14 @@ export default async function ContactPage() {
   const settings = await getSiteSettings();
 
   return (
-    <div className="pt-28 pb-16 bg-[#080808]">
+    <div className="pt-28 pb-16 bg-[#0B1026]">
       {/* Header */}
       <section className="py-16 sm:py-20 text-center relative overflow-hidden">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-[#D6A64B]/10 rounded-full blur-[140px] pointer-events-none" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-[#2563FF]/10 rounded-full blur-[140px] pointer-events-none" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#171717] border border-[#D6A64B]/35 shadow-lg">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#D6A64B]" />
-            <span className="text-xs font-bold tracking-widest text-[#F5DFA9] uppercase">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1E293B] border border-[#2563FF]/35 shadow-lg">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2563FF]" />
+            <span className="text-xs font-bold tracking-widest text-[#93C5FD] uppercase">
               EXECUTIVE CONVERSATIONS
             </span>
           </div>

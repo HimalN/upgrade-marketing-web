@@ -43,9 +43,9 @@ export default function AdminProfilePage() {
         </p>
       </div>
 
-      <form onSubmit={handleSave} className="p-8 rounded-3xl bg-[#111111] border border-zinc-800 space-y-6 text-xs">
+      <form onSubmit={handleSave} className="p-8 rounded-3xl bg-[#1E293B] border border-zinc-800 space-y-6 text-xs">
         <div className="space-y-4">
-          <h3 className="text-sm font-bold text-white border-l-2 border-[#D6A64B] pl-2.5">
+          <h3 className="text-sm font-bold text-white border-l-2 border-[#2563FF] pl-2.5">
             Identity Details
           </h3>
 
@@ -56,7 +56,7 @@ export default function AdminProfilePage() {
               value={profile.name}
               onChange={(e) => setProfile((prev) => ({ ...prev, name: e.target.value }))}
               required
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
 
@@ -67,13 +67,13 @@ export default function AdminProfilePage() {
               value={profile.email}
               onChange={(e) => setProfile((prev) => ({ ...prev, email: e.target.value }))}
               required
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
         </div>
 
         <div className="space-y-4 pt-4 border-t border-zinc-800">
-          <h3 className="text-sm font-bold text-white border-l-2 border-[#D6A64B] pl-2.5">
+          <h3 className="text-sm font-bold text-white border-l-2 border-[#2563FF] pl-2.5">
             Change Master Password
           </h3>
 
@@ -84,7 +84,7 @@ export default function AdminProfilePage() {
               value={profile.currentPassword}
               onChange={(e) => setProfile((prev) => ({ ...prev, currentPassword: e.target.value }))}
               placeholder="••••••••••••"
-              className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
             />
           </div>
 
@@ -96,7 +96,7 @@ export default function AdminProfilePage() {
                 value={profile.newPassword}
                 onChange={(e) => setProfile((prev) => ({ ...prev, newPassword: e.target.value }))}
                 placeholder="••••••••••••"
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
             <div>
@@ -106,7 +106,7 @@ export default function AdminProfilePage() {
                 value={profile.confirmPassword}
                 onChange={(e) => setProfile((prev) => ({ ...prev, confirmPassword: e.target.value }))}
                 placeholder="••••••••••••"
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
           </div>
@@ -116,7 +116,7 @@ export default function AdminProfilePage() {
           <button
             type="submit"
             disabled={isSaving}
-            className="px-6 py-2.5 rounded-xl bg-[#D6A64B] text-[#080808] font-bold uppercase tracking-wider hover:bg-[#E8C477] transition-all"
+            className="px-6 py-2.5 rounded-xl bg-[#2563FF] text-white font-bold uppercase tracking-wider hover:bg-[#06B6D4] transition-all"
           >
             {isSaving ? "Updating..." : "Update Credentials"}
           </button>

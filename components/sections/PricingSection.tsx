@@ -16,15 +16,15 @@ export default function PricingSection({
   subtitle = "Invest in your brand's growth with transparent, high-ROI tiers",
 }: PricingSectionProps) {
   return (
-    <section id="pricing" className="py-20 bg-[#080808] relative overflow-hidden border-t border-[rgba(214,166,75,0.15)] scroll-mt-20 lg:scroll-mt-24">
+    <section id="pricing" className="py-20 bg-transparent relative overflow-hidden border-t border-[rgba(37, 99, 255,0.15)] scroll-mt-20 lg:scroll-mt-24">
       {/* Background glow */}
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-[#D6A64B]/5 rounded-full blur-[150px] pointer-events-none" />
+      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-[#2563FF]/5 rounded-full blur-[150px] pointer-events-none" />
 
       <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 relative z-10">
         <div className="text-center max-w-2xl mx-auto mb-14 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#171717] border border-[#D6A64B]/30">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#D6A64B]" />
-            <span className="text-[10px] sm:text-xs font-semibold tracking-wider text-[#E8C477]">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1E293B] border border-[#2563FF]/30">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2563FF]" />
+            <span className="text-[10px] sm:text-xs font-semibold tracking-wider text-[#06B6D4]">
               Strategic Packages
             </span>
           </div>
@@ -47,13 +47,13 @@ export default function PricingSection({
                 key={pkg.id || idx}
                 className={`relative rounded-3xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 ${
                   isPopular
-                    ? "bg-[#141414] border-2 border-[#D6A64B] shadow-[0_0_40px_rgba(214,166,75,0.25)] lg:-translate-y-2"
-                    : "bg-[#111111] border border-[rgba(214,166,75,0.2)] hover:border-[#D6A64B]/60"
+                    ? "bg-[#1E293B]/85 backdrop-blur-md border-2 border-[#2563FF] shadow-[0_0_40px_rgba(37, 99, 255,0.25)] lg:-translate-y-2"
+                    : "bg-[#1E293B]/75 backdrop-blur-md border border-[rgba(37, 99, 255,0.2)] hover:border-[#2563FF]/60"
                 }`}
               >
                 {/* Popular Highlight Ribbon */}
                 {isPopular && (
-                  <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-[#F5DFA9] via-[#D6A64B] to-[#99732B] text-[#080808] text-[10px] font-black uppercase tracking-widest shadow-lg flex items-center gap-1">
+                  <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-[#2563FF] via-[#06B6D4] to-[#2563FF] text-white text-[10px] font-black uppercase tracking-widest shadow-lg flex items-center gap-1">
                     <Sparkles className="w-3 h-3" />
                     <span>Most Requested</span>
                   </div>
@@ -61,7 +61,7 @@ export default function PricingSection({
 
                 <div className="space-y-6">
                   <div>
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#D6A64B]">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#2563FF]">
                       {pkg.service_name || "Package Tier"}
                     </span>
                     <h3 className="text-xl font-black text-white mt-1">{pkg.name}</h3>
@@ -94,7 +94,7 @@ export default function PricingSection({
                       {pkg.features &&
                         pkg.features.map((feat, fIdx) => (
                           <li key={fIdx} className="flex items-start gap-2.5 text-xs text-zinc-300">
-                            <Check className="w-4 h-4 text-[#D6A64B] shrink-0 mt-0.5" />
+                            <Check className="w-4 h-4 text-[#2563FF] shrink-0 mt-0.5" />
                             <span className="leading-snug">{feat}</span>
                           </li>
                         ))}
@@ -108,8 +108,8 @@ export default function PricingSection({
                     href="#contact"
                     className={`w-full py-3.5 rounded-full font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-1.5 transition-all cursor-pointer ${
                       isPopular
-                        ? "bg-gradient-to-r from-[#F5DFA9] via-[#D6A64B] to-[#99732B] text-[#080808] hover:shadow-[0_0_25px_rgba(214,166,75,0.4)]"
-                        : "bg-[#171717] text-white border border-[#D6A64B]/30 hover:border-[#D6A64B] hover:text-[#E8C477]"
+                        ? "bg-gradient-to-r from-[#2563FF] via-[#06B6D4] to-[#2563FF] text-white hover:shadow-[0_0_25px_rgba(37, 99, 255,0.4)]"
+                        : "bg-[#1E293B] text-white border border-[#2563FF]/30 hover:border-[#2563FF] hover:text-[#06B6D4]"
                     }`}
                   >
                     <span>Get Started</span>
@@ -117,7 +117,7 @@ export default function PricingSection({
                   </a>
 
                   <p className="text-[10px] text-center text-zinc-500 mt-3 flex items-center justify-center gap-1">
-                    <ShieldCheck className="w-3 h-3 text-[#D6A64B]" />
+                    <ShieldCheck className="w-3 h-3 text-[#2563FF]" />
                     <span>Includes Custom Contract & SLA</span>
                   </p>
                 </div>
@@ -127,7 +127,7 @@ export default function PricingSection({
         </div>
 
         {/* Custom Pricing Note */}
-        <div className="mt-16 p-8 rounded-2xl bg-[#111111] border border-[#D6A64B]/20 text-center max-w-3xl mx-auto space-y-4">
+        <div className="mt-16 p-8 rounded-2xl bg-[#1E293B] border border-[#2563FF]/20 text-center max-w-3xl mx-auto space-y-4">
           <h4 className="text-lg font-bold text-white">Need an Enterprise or Custom Multi-Channel Retainer?</h4>
           <p className="text-sm text-zinc-400 max-w-xl mx-auto">
             We routinely architect custom packages for international television commercials, multi-country digital advertising, and enterprise headless migrations.
@@ -135,7 +135,7 @@ export default function PricingSection({
           <div>
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-bold text-[#E8C477] hover:text-white cursor-pointer"
+              className="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-bold text-[#06B6D4] hover:text-white cursor-pointer"
             >
               <span>Request Bespoke Proposal</span>
               <ArrowRight className="w-3.5 h-3.5" />

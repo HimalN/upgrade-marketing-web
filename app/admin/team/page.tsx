@@ -103,7 +103,7 @@ export default function TeamManagementPage() {
 
         <button
           onClick={handleCreateNew}
-          className="px-5 py-2.5 rounded-xl bg-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:bg-[#E8C477]"
+          className="px-5 py-2.5 rounded-xl bg-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:bg-[#06B6D4]"
         >
           <Plus className="w-4 h-4" />
           <span>Add Team Member</span>
@@ -113,7 +113,7 @@ export default function TeamManagementPage() {
       {isEditing && (
         <form
           onSubmit={handleSave}
-          className="p-6 rounded-3xl bg-[#111111] border border-[#D6A64B] space-y-4 text-xs"
+          className="p-6 rounded-3xl bg-[#1E293B] border border-[#2563FF] space-y-4 text-xs"
         >
           <div className="flex items-center justify-between pb-3 border-b border-zinc-800">
             <h3 className="font-bold text-white text-base">Team Member Profile</h3>
@@ -134,7 +134,7 @@ export default function TeamManagementPage() {
                 value={currentMember.name || ""}
                 onChange={(e) => setCurrentMember((prev) => ({ ...prev, name: e.target.value }))}
                 required
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
             <div>
@@ -146,7 +146,7 @@ export default function TeamManagementPage() {
                   setCurrentMember((prev) => ({ ...prev, designation: e.target.value }))
                 }
                 required
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
           </div>
@@ -159,7 +159,7 @@ export default function TeamManagementPage() {
               onChange={(e) =>
                 setCurrentMember((prev) => ({ ...prev, profile_photo: e.target.value }))
               }
-              className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
             />
           </div>
 
@@ -169,7 +169,7 @@ export default function TeamManagementPage() {
               rows={3}
               value={currentMember.bio || ""}
               onChange={(e) => setCurrentMember((prev) => ({ ...prev, bio: e.target.value }))}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
             />
           </div>
 
@@ -180,7 +180,7 @@ export default function TeamManagementPage() {
               value={skillsText}
               onChange={(e) => setSkillsText(e.target.value)}
               placeholder="Creative Direction, Brand Strategy, 3D WebGL"
-              className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
             />
           </div>
 
@@ -193,7 +193,7 @@ export default function TeamManagementPage() {
                 onChange={(e) =>
                   setCurrentMember((prev) => ({ ...prev, linkedin_url: e.target.value }))
                 }
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
             <div>
@@ -204,7 +204,7 @@ export default function TeamManagementPage() {
                 onChange={(e) =>
                   setCurrentMember((prev) => ({ ...prev, twitter_url: e.target.value }))
                 }
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
           </div>
@@ -219,7 +219,7 @@ export default function TeamManagementPage() {
             </button>
             <button
               type="submit"
-              className="px-5 py-2 rounded-lg bg-[#D6A64B] text-[#080808] font-bold"
+              className="px-5 py-2 rounded-lg bg-[#2563FF] text-white font-bold"
             >
               Save Member
             </button>
@@ -232,19 +232,19 @@ export default function TeamManagementPage() {
         {team.map((member) => (
           <div
             key={member.id}
-            className="p-6 rounded-3xl bg-[#111111] border border-zinc-800 flex items-start gap-4"
+            className="p-6 rounded-3xl bg-[#1E293B] border border-zinc-800 flex items-start gap-4"
           >
             <div className="relative w-16 h-16 rounded-2xl overflow-hidden shrink-0 border border-zinc-800">
               <Image src={member.profile_photo} alt={member.name} fill sizes="64px" className="object-cover" />
             </div>
             <div className="flex-1 space-y-1">
               <h4 className="font-bold text-white text-sm">{member.name}</h4>
-              <p className="text-xs text-[#E8C477]">{member.designation}</p>
+              <p className="text-xs text-[#06B6D4]">{member.designation}</p>
               <p className="text-[11px] text-zinc-400 line-clamp-2">{member.bio}</p>
               <div className="flex items-center gap-2 pt-2">
                 <button
                   onClick={() => handleEdit(member)}
-                  className="p-1 rounded bg-zinc-800 hover:bg-[#D6A64B] text-zinc-300 hover:text-black"
+                  className="p-1 rounded bg-zinc-800 hover:bg-[#2563FF] text-zinc-300 hover:text-black"
                 >
                   <Edit2 className="w-3 h-3" />
                 </button>

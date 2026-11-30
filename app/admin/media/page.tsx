@@ -113,7 +113,7 @@ export default function MediaLibraryPage() {
           </p>
         </div>
 
-        <label className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#D6A64B] via-[#E8C477] to-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-2 cursor-pointer shadow-lg hover:shadow-xl transition-all">
+        <label className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#2563FF] via-[#06B6D4] to-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-2 cursor-pointer shadow-lg hover:shadow-xl transition-all">
           <Upload className="w-4 h-4" />
           <span>{isUploading ? "Uploading..." : "Upload New File"}</span>
           <input
@@ -127,7 +127,7 @@ export default function MediaLibraryPage() {
       </div>
 
       {/* Search */}
-      <div className="p-4 rounded-2xl bg-[#111111] border border-zinc-800 flex items-center">
+      <div className="p-4 rounded-2xl bg-[#1E293B] border border-zinc-800 flex items-center">
         <Search className="w-4 h-4 text-zinc-500 mr-3" />
         <input
           type="text"
@@ -143,7 +143,7 @@ export default function MediaLibraryPage() {
         {filteredMedia.map((item) => (
           <div
             key={item.id}
-            className="group rounded-2xl overflow-hidden bg-[#111111] border border-zinc-800 hover:border-[#D6A64B]/60 transition-all flex flex-col"
+            className="group rounded-2xl overflow-hidden bg-[#1E293B] border border-zinc-800 hover:border-[#2563FF]/60 transition-all flex flex-col"
           >
             <div className="relative aspect-video w-full bg-zinc-900 overflow-hidden">
               <Image src={item.url} alt={item.name} fill sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw" className="object-cover" />
@@ -160,7 +160,7 @@ export default function MediaLibraryPage() {
               <div className="pt-2 border-t border-zinc-800/80 flex items-center justify-between">
                 <button
                   onClick={() => copyToClipboard(item.url, item.id)}
-                  className="px-2.5 py-1 rounded bg-zinc-800 hover:bg-[#D6A64B] text-zinc-300 hover:text-black text-[10px] font-bold flex items-center gap-1 transition-colors"
+                  className="px-2.5 py-1 rounded bg-zinc-800 hover:bg-[#2563FF] text-zinc-300 hover:text-black text-[10px] font-bold flex items-center gap-1 transition-colors"
                 >
                   {copiedId === item.id ? (
                     <>
