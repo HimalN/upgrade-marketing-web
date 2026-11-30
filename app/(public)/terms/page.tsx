@@ -5,10 +5,10 @@ export const metadata = {
 
 export default function TermsPage() {
   return (
-    <div className="pt-32 pb-24 bg-[#080808]">
+    <div className="pt-32 pb-24 bg-[#0B1026]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 text-zinc-300">
         <div className="space-y-3">
-          <span className="text-xs font-bold uppercase tracking-widest text-[#D6A64B]">LEGAL</span>
+          <span className="text-xs font-bold uppercase tracking-widest text-[#2563FF]">LEGAL</span>
           <h1 className="text-4xl font-black text-white">Terms of Engagement</h1>
           <p className="text-xs text-zinc-500">Effective Date: January 1, 2026</p>
         </div>

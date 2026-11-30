@@ -94,7 +94,7 @@ export default function FaqsManagementPage() {
 
         <button
           onClick={handleCreateNew}
-          className="px-5 py-2.5 rounded-xl bg-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:bg-[#E8C477]"
+          className="px-5 py-2.5 rounded-xl bg-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:bg-[#06B6D4]"
         >
           <Plus className="w-4 h-4" />
           <span>New FAQ</span>
@@ -104,7 +104,7 @@ export default function FaqsManagementPage() {
       {isEditing && (
         <form
           onSubmit={handleSave}
-          className="p-6 rounded-3xl bg-[#111111] border border-[#D6A64B] space-y-4 text-xs"
+          className="p-6 rounded-3xl bg-[#1E293B] border border-[#2563FF] space-y-4 text-xs"
         >
           <div className="flex items-center justify-between pb-3 border-b border-zinc-800">
             <h3 className="font-bold text-white text-base">FAQ Entry</h3>
@@ -125,7 +125,7 @@ export default function FaqsManagementPage() {
                 value={currentFaq.question || ""}
                 onChange={(e) => setCurrentFaq((prev) => ({ ...prev, question: e.target.value }))}
                 required
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
             <div>
@@ -134,7 +134,7 @@ export default function FaqsManagementPage() {
                 type="text"
                 value={currentFaq.category || "General"}
                 onChange={(e) => setCurrentFaq((prev) => ({ ...prev, category: e.target.value }))}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
           </div>
@@ -146,7 +146,7 @@ export default function FaqsManagementPage() {
               value={currentFaq.answer || ""}
               onChange={(e) => setCurrentFaq((prev) => ({ ...prev, answer: e.target.value }))}
               required
-              className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
             />
           </div>
 
@@ -160,7 +160,7 @@ export default function FaqsManagementPage() {
             </button>
             <button
               type="submit"
-              className="px-5 py-2 rounded-lg bg-[#D6A64B] text-[#080808] font-bold"
+              className="px-5 py-2 rounded-lg bg-[#2563FF] text-white font-bold"
             >
               Save Question
             </button>
@@ -173,11 +173,11 @@ export default function FaqsManagementPage() {
         {faqs.map((faq) => (
           <div
             key={faq.id}
-            className="p-6 rounded-2xl bg-[#111111] border border-zinc-800 flex items-start justify-between gap-4"
+            className="p-6 rounded-2xl bg-[#1E293B] border border-zinc-800 flex items-start justify-between gap-4"
           >
             <div className="space-y-1">
               <div className="flex items-center gap-2">
-                <span className="text-[10px] font-bold uppercase tracking-wider text-[#D6A64B] bg-[#D6A64B]/10 px-2 py-0.5 rounded">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-[#2563FF] bg-[#2563FF]/10 px-2 py-0.5 rounded">
                   {faq.category}
                 </span>
                 <h4 className="font-bold text-white text-sm">{faq.question}</h4>
@@ -188,7 +188,7 @@ export default function FaqsManagementPage() {
             <div className="flex items-center space-x-2 shrink-0">
               <button
                 onClick={() => handleEdit(faq)}
-                className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#D6A64B] text-zinc-300 hover:text-black"
+                className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#2563FF] text-zinc-300 hover:text-black"
               >
                 <Edit2 className="w-3.5 h-3.5" />
               </button>

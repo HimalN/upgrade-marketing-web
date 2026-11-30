@@ -40,12 +40,12 @@ const STEPS = [
 
 export default function ProcessSection() {
   return (
-    <section id="process" className="py-20 bg-[#080808] relative overflow-hidden border-t border-[rgba(214,166,75,0.15)] scroll-mt-20 lg:scroll-mt-24">
+    <section id="process" className="py-20 bg-transparent relative overflow-hidden border-t border-[rgba(37, 99, 255,0.15)] scroll-mt-20 lg:scroll-mt-24">
       <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 relative z-10">
         <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#171717] border border-[#D6A64B]/30">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#D6A64B]" />
-            <span className="text-[10px] sm:text-xs font-semibold tracking-wider text-[#E8C477]">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1E293B] border border-[#2563FF]/30">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2563FF]" />
+            <span className="text-[10px] sm:text-xs font-semibold tracking-wider text-[#06B6D4]">
               Our Proven Protocol
             </span>
           </div>
@@ -66,7 +66,7 @@ export default function ProcessSection() {
             return (
               <div
                 key={idx}
-                className="group relative p-6 sm:p-8 rounded-2xl bg-[#111111] border border-[rgba(214,166,75,0.22)] hover:border-[#D6A64B]/70 transition-all duration-300 flex flex-col justify-between hover:shadow-[0_15px_35px_-10px_rgba(214,166,75,0.2)]"
+                className="group relative p-6 sm:p-8 rounded-2xl bg-[#1E293B]/75 backdrop-blur-md border border-[rgba(37, 99, 255,0.22)] hover:border-[#2563FF]/70 transition-all duration-300 flex flex-col justify-between hover:shadow-[0_15px_35px_-10px_rgba(37, 99, 255,0.2)]"
               >
                 <div>
                   {/* Step Number with Metallic Gold typography */}
@@ -74,16 +74,16 @@ export default function ProcessSection() {
                     <span className="text-4xl sm:text-5xl font-black gold-gradient-text tracking-tighter">
                       {step.step}
                     </span>
-                    <div className="w-10 h-10 rounded-lg bg-[#171717] border border-[#D6A64B]/30 flex items-center justify-center text-[#E8C477] group-hover:border-[#E8C477] transition-colors">
+                    <div className="w-10 h-10 rounded-lg bg-[#1E293B] border border-[#2563FF]/30 flex items-center justify-center text-[#06B6D4] group-hover:border-[#06B6D4] transition-colors">
                       <Icon className="w-4 h-4" />
                     </div>
                   </div>
 
-                  <span className="text-xs uppercase tracking-widest font-bold text-[#E8C477] block mb-2">
+                  <span className="text-xs uppercase tracking-widest font-bold text-[#06B6D4] block mb-2">
                     Phase {step.step} — {step.phase}
                   </span>
 
-                  <h3 className="text-lg font-bold text-white mb-3 group-hover:text-[#F5DFA9] transition-colors">
+                  <h3 className="text-lg font-bold text-white mb-3 group-hover:text-[#93C5FD] transition-colors">
                     {step.title}
                   </h3>
 
@@ -92,7 +92,7 @@ export default function ProcessSection() {
 
                 <div className="mt-8 pt-4 border-t border-zinc-800/80 flex items-center justify-between">
                   <span className="text-[11px] text-zinc-500 font-medium">Standard SLA</span>
-                  <span className="text-[11px] text-[#D6A64B] font-semibold">100% Quality Assurance</span>
+                  <span className="text-[11px] text-[#2563FF] font-semibold">100% Quality Assurance</span>
                 </div>
               </div>
             );
@@ -103,7 +103,7 @@ export default function ProcessSection() {
         <div className="mt-16 text-center">
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#171717] border border-[#D6A64B]/40 text-white font-semibold text-sm hover:border-[#D6A64B] hover:text-[#E8C477] hover:shadow-[0_0_25px_rgba(214,166,75,0.2)] transition-all"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#1E293B] border border-[#2563FF]/40 text-white font-semibold text-sm hover:border-[#2563FF] hover:text-[#06B6D4] hover:shadow-[0_0_25px_rgba(37, 99, 255,0.2)] transition-all"
           >
             <span>Initiate Phase 01: Discover Your Brand Potential</span>
             <ArrowRight className="w-4 h-4" />

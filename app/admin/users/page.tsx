@@ -67,7 +67,7 @@ export default function UserManagementPage() {
 
         <button
           onClick={() => setShowAdd(!showAdd)}
-          className="px-5 py-2.5 rounded-xl bg-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:bg-[#E8C477]"
+          className="px-5 py-2.5 rounded-xl bg-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:bg-[#06B6D4]"
         >
           <Plus className="w-4 h-4" />
           <span>Add Admin User</span>
@@ -77,7 +77,7 @@ export default function UserManagementPage() {
       {showAdd && (
         <form
           onSubmit={handleAddUser}
-          className="p-6 rounded-2xl bg-[#111111] border border-[#D6A64B] space-y-4 text-xs"
+          className="p-6 rounded-2xl bg-[#1E293B] border border-[#2563FF] space-y-4 text-xs"
         >
           <h3 className="font-bold text-white text-sm">Provision New Administrator</h3>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -88,7 +88,7 @@ export default function UserManagementPage() {
                 value={newName}
                 onChange={(e) => setNewName(e.target.value)}
                 required
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
             <div>
@@ -98,7 +98,7 @@ export default function UserManagementPage() {
                 value={newEmail}
                 onChange={(e) => setNewEmail(e.target.value)}
                 required
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
             <div>
@@ -106,7 +106,7 @@ export default function UserManagementPage() {
               <select
                 value={newRole}
                 onChange={(e) => setNewRole(e.target.value as "admin" | "editor")}
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               >
                 <option value="admin">Administrator</option>
                 <option value="editor">Editor</option>
@@ -123,7 +123,7 @@ export default function UserManagementPage() {
             </button>
             <button
               type="submit"
-              className="px-5 py-2 rounded-lg bg-[#D6A64B] text-[#080808] font-bold"
+              className="px-5 py-2 rounded-lg bg-[#2563FF] text-white font-bold"
             >
               Provision Account
             </button>
@@ -131,10 +131,10 @@ export default function UserManagementPage() {
         </form>
       )}
 
-      <div className="p-6 rounded-3xl bg-[#111111] border border-zinc-800 space-y-4">
+      <div className="p-6 rounded-3xl bg-[#1E293B] border border-zinc-800 space-y-4">
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs">
-            <thead className="bg-[#171717] text-zinc-400 uppercase tracking-wider border-b border-zinc-800">
+            <thead className="bg-[#1E293B] text-zinc-400 uppercase tracking-wider border-b border-zinc-800">
               <tr>
                 <th className="py-3 px-4">User</th>
                 <th className="py-3 px-4">Email</th>
@@ -147,7 +147,7 @@ export default function UserManagementPage() {
               {users.map((u) => (
                 <tr key={u.id}>
                   <td className="py-3 px-4 font-bold text-white flex items-center gap-2">
-                    <div className="w-7 h-7 rounded-full bg-[#D6A64B]/20 text-[#D6A64B] flex items-center justify-center font-bold">
+                    <div className="w-7 h-7 rounded-full bg-[#2563FF]/20 text-[#2563FF] flex items-center justify-center font-bold">
                       {u.name.charAt(0)}
                     </div>
                     <span>{u.name}</span>
@@ -157,7 +157,7 @@ export default function UserManagementPage() {
                     <span
                       className={`px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider ${
                         u.role === "super_admin"
-                          ? "bg-[#D6A64B]/20 text-[#D6A64B] border border-[#D6A64B]/30"
+                          ? "bg-[#2563FF]/20 text-[#2563FF] border border-[#2563FF]/30"
                           : "bg-blue-500/20 text-blue-300 border border-blue-500/30"
                       }`}
                     >

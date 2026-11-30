@@ -22,14 +22,14 @@ export default async function AboutPage() {
   ]);
 
   return (
-    <div className="pt-28 pb-16 bg-[#080808]">
+    <div className="pt-28 pb-16 bg-[#0B1026]">
       {/* Hero Header */}
       <section className="py-16 sm:py-24 relative overflow-hidden text-center">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-[#D6A64B]/10 rounded-full blur-[140px] pointer-events-none" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-[#2563FF]/10 rounded-full blur-[140px] pointer-events-none" />
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#171717] border border-[#D6A64B]/35 shadow-lg">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#D6A64B]" />
-            <span className="text-xs font-bold tracking-widest text-[#F5DFA9] uppercase">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1E293B] border border-[#2563FF]/35 shadow-lg">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2563FF]" />
+            <span className="text-xs font-bold tracking-widest text-[#93C5FD] uppercase">
               OUR ESSENCE & HERITAGE
             </span>
           </div>
@@ -50,7 +50,7 @@ export default async function AboutPage() {
         <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div className="space-y-6">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#D6A64B]">
+              <span className="text-xs font-bold uppercase tracking-widest text-[#2563FF]">
                 THE UPGRADE STORY
               </span>
               <h2 className="text-3xl sm:text-4xl font-black text-white">
@@ -63,18 +63,18 @@ export default async function AboutPage() {
                 Over the past 8+ years, our studio has evolved from crafting bespoke brand identities for boutique luxury ventures into orchestrating multi-million dollar television commercials, global digital flagships, and high-conversion ad engines across 14 international jurisdictions.
               </p>
               <div className="pt-4 grid grid-cols-2 gap-4">
-                <div className="p-4 rounded-xl bg-[#111111] border border-zinc-800">
+                <div className="p-4 rounded-xl bg-[#1E293B] border border-zinc-800">
                   <h4 className="text-white font-bold text-sm">Direct Leadership</h4>
                   <p className="text-xs text-zinc-400 mt-1">Founders lead every key client brief directly.</p>
                 </div>
-                <div className="p-4 rounded-xl bg-[#111111] border border-zinc-800">
+                <div className="p-4 rounded-xl bg-[#1E293B] border border-zinc-800">
                   <h4 className="text-white font-bold text-sm">Zero Templates</h4>
                   <p className="text-xs text-zinc-400 mt-1">Every pixel is custom-engineered from scratch.</p>
                 </div>
               </div>
             </div>
 
-            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden border border-[#D6A64B]/30 shadow-2xl">
+            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden border border-[#2563FF]/30 shadow-2xl">
               <Image
                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
                 alt="Upgrade Collaborative Studio"
@@ -88,12 +88,12 @@ export default async function AboutPage() {
       </section>
 
       {/* Mission, Vision, Core Values */}
-      <section className="py-20 border-t border-zinc-800/80 bg-[#0c0c0c]">
+      <section className="py-20 border-t border-zinc-800/80 bg-[#0B1026]">
         <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Mission */}
-            <div className="p-8 rounded-3xl bg-[#141414] border border-[#D6A64B]/20 space-y-4">
-              <div className="w-12 h-12 rounded-xl bg-[#D6A64B]/10 border border-[#D6A64B]/30 flex items-center justify-center text-[#E8C477]">
+            <div className="p-8 rounded-3xl bg-[#1E293B] border border-[#2563FF]/20 space-y-4">
+              <div className="w-12 h-12 rounded-xl bg-[#2563FF]/10 border border-[#2563FF]/30 flex items-center justify-center text-[#06B6D4]">
                 <Target className="w-6 h-6" />
               </div>
               <h3 className="text-xl font-bold text-white">Our Mission</h3>
@@ -103,8 +103,8 @@ export default async function AboutPage() {
             </div>
 
             {/* Vision */}
-            <div className="p-8 rounded-3xl bg-[#141414] border border-[#D6A64B]/20 space-y-4">
-              <div className="w-12 h-12 rounded-xl bg-[#D6A64B]/10 border border-[#D6A64B]/30 flex items-center justify-center text-[#E8C477]">
+            <div className="p-8 rounded-3xl bg-[#1E293B] border border-[#2563FF]/20 space-y-4">
+              <div className="w-12 h-12 rounded-xl bg-[#2563FF]/10 border border-[#2563FF]/30 flex items-center justify-center text-[#06B6D4]">
                 <Eye className="w-6 h-6" />
               </div>
               <h3 className="text-xl font-bold text-white">Our Vision</h3>
@@ -114,26 +114,26 @@ export default async function AboutPage() {
             </div>
 
             {/* Core Values */}
-            <div className="p-8 rounded-3xl bg-[#141414] border border-[#D6A64B]/20 space-y-4">
-              <div className="w-12 h-12 rounded-xl bg-[#D6A64B]/10 border border-[#D6A64B]/30 flex items-center justify-center text-[#E8C477]">
+            <div className="p-8 rounded-3xl bg-[#1E293B] border border-[#2563FF]/20 space-y-4">
+              <div className="w-12 h-12 rounded-xl bg-[#2563FF]/10 border border-[#2563FF]/30 flex items-center justify-center text-[#06B6D4]">
                 <Gem className="w-6 h-6" />
               </div>
               <h3 className="text-xl font-bold text-white">Core Values</h3>
               <ul className="space-y-2 text-xs text-zinc-300">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#D6A64B]" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#2563FF]" />
                   <span>Uncompromised Creative Prestige</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#D6A64B]" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#2563FF]" />
                   <span>Ruthless Commercial Accountability</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#D6A64B]" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#2563FF]" />
                   <span>Radical Client Transparency</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#D6A64B]" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#2563FF]" />
                   <span>Continuous Innovation & Speed</span>
                 </li>
               </ul>
@@ -143,7 +143,7 @@ export default async function AboutPage() {
       </section>
 
       {/* Statistics Banner */}
-      <section className="py-16 bg-[#111111] border-y border-[rgba(214,166,75,0.2)]">
+      <section className="py-16 bg-[#1E293B] border-y border-[rgba(37, 99, 255,0.2)]">
         <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             {statistics.map((stat) => (

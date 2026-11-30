@@ -146,7 +146,7 @@ export default function PortfolioManagementPage() {
 
         <button
           onClick={handleCreateNew}
-          className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#D6A64B] via-[#E8C477] to-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:shadow-xl transition-all"
+          className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#2563FF] via-[#06B6D4] to-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:shadow-xl transition-all"
         >
           <Plus className="w-4 h-4" />
           <span>Publish New Project</span>
@@ -155,7 +155,7 @@ export default function PortfolioManagementPage() {
 
       {/* Editor Modal */}
       {isEditing && (
-        <div className="p-8 rounded-3xl bg-[#111111] border-2 border-[#D6A64B] shadow-2xl space-y-6">
+        <div className="p-8 rounded-3xl bg-[#1E293B] border-2 border-[#2563FF] shadow-2xl space-y-6">
           <div className="flex items-center justify-between pb-4 border-b border-zinc-800">
             <h2 className="text-xl font-bold text-white">
               {currentProject.id ? "Edit Case Study" : "Publish New Case Study"}
@@ -172,7 +172,7 @@ export default function PortfolioManagementPage() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div>
                 <label className="font-semibold text-zinc-300 block mb-1">
-                  Project Title <span className="text-[#D6A64B]">*</span>
+                  Project Title <span className="text-[#2563FF]">*</span>
                 </label>
                 <input
                   type="text"
@@ -186,7 +186,7 @@ export default function PortfolioManagementPage() {
                   }
                   required
                   placeholder="e.g. Aura Haute Parfumerie"
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
 
@@ -200,7 +200,7 @@ export default function PortfolioManagementPage() {
                   }
                   required
                   placeholder="e.g. Aura Fragrances Paris"
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
 
@@ -211,7 +211,7 @@ export default function PortfolioManagementPage() {
                   onChange={(e) =>
                     setCurrentProject((prev) => ({ ...prev, category_id: e.target.value }))
                   }
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 >
                   {categories.map((c) => (
                     <option key={c.id} value={c.id}>
@@ -232,7 +232,7 @@ export default function PortfolioManagementPage() {
                     setCurrentProject((prev) => ({ ...prev, slug: slugify(e.target.value) }))
                   }
                   required
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
 
@@ -245,7 +245,7 @@ export default function PortfolioManagementPage() {
                     setCurrentProject((prev) => ({ ...prev, live_url: e.target.value }))
                   }
                   placeholder="https://clientwebsite.com"
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
 
@@ -257,7 +257,7 @@ export default function PortfolioManagementPage() {
                   onChange={(e) =>
                     setCurrentProject((prev) => ({ ...prev, completion_date: e.target.value }))
                   }
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
             </div>
@@ -271,7 +271,7 @@ export default function PortfolioManagementPage() {
                   setCurrentProject((prev) => ({ ...prev, cover_image: e.target.value }))
                 }
                 placeholder="https://images.unsplash.com/..."
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
 
@@ -283,7 +283,7 @@ export default function PortfolioManagementPage() {
                 onChange={(e) =>
                   setCurrentProject((prev) => ({ ...prev, short_description: e.target.value }))
                 }
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
 
@@ -295,7 +295,7 @@ export default function PortfolioManagementPage() {
                 onChange={(e) =>
                   setCurrentProject((prev) => ({ ...prev, full_description: e.target.value }))
                 }
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
 
@@ -309,7 +309,7 @@ export default function PortfolioManagementPage() {
                     setCurrentProject((prev) => ({ ...prev, objectives: e.target.value }))
                   }
                   placeholder="Key targets and benchmarks..."
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
 
@@ -322,7 +322,7 @@ export default function PortfolioManagementPage() {
                     setCurrentProject((prev) => ({ ...prev, approach: e.target.value }))
                   }
                   placeholder="Design decisions, aesthetic..."
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
 
@@ -335,7 +335,7 @@ export default function PortfolioManagementPage() {
                     setCurrentProject((prev) => ({ ...prev, results: e.target.value }))
                   }
                   placeholder="Metrics, sales lift, awards..."
-                  className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                  className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
                 />
               </div>
             </div>
@@ -349,7 +349,7 @@ export default function PortfolioManagementPage() {
                 value={galleryText}
                 onChange={(e) => setGalleryText(e.target.value)}
                 placeholder="https://images.unsplash.com/...&#10;https://images.unsplash.com/..."
-                className="w-full bg-[#080808] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#D6A64B]"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-xl px-4 py-2.5 text-white focus:outline-none focus:border-[#2563FF]"
               />
             </div>
 
@@ -361,7 +361,7 @@ export default function PortfolioManagementPage() {
                   onChange={(e) =>
                     setCurrentProject((prev) => ({ ...prev, is_featured: e.target.checked }))
                   }
-                  className="w-4 h-4 accent-[#D6A64B] rounded"
+                  className="w-4 h-4 accent-[#2563FF] rounded"
                 />
                 <span className="font-semibold text-white">Feature on Homepage</span>
               </label>
@@ -373,7 +373,7 @@ export default function PortfolioManagementPage() {
                   onChange={(e) =>
                     setCurrentProject((prev) => ({ ...prev, is_published: e.target.checked }))
                   }
-                  className="w-4 h-4 accent-[#D6A64B] rounded"
+                  className="w-4 h-4 accent-[#2563FF] rounded"
                 />
                 <span className="font-semibold text-white">Published & Visible</span>
               </label>
@@ -389,7 +389,7 @@ export default function PortfolioManagementPage() {
               </button>
               <button
                 type="submit"
-                className="px-6 py-2.5 rounded-xl bg-[#D6A64B] text-[#080808] font-bold uppercase tracking-wider hover:bg-[#E8C477]"
+                className="px-6 py-2.5 rounded-xl bg-[#2563FF] text-white font-bold uppercase tracking-wider hover:bg-[#06B6D4]"
               >
                 Save Project
               </button>
@@ -399,16 +399,16 @@ export default function PortfolioManagementPage() {
       )}
 
       {/* Projects Table */}
-      <div className="p-6 sm:p-8 rounded-3xl bg-[#111111] border border-zinc-800 space-y-4">
+      <div className="p-6 sm:p-8 rounded-3xl bg-[#1E293B] border border-zinc-800 space-y-4">
         {isLoading ? (
           <div className="py-16 text-center">
-            <RefreshCw className="w-8 h-8 text-[#D6A64B] animate-spin mx-auto mb-2" />
+            <RefreshCw className="w-8 h-8 text-[#2563FF] animate-spin mx-auto mb-2" />
             <p className="text-xs text-zinc-400">Loading portfolio...</p>
           </div>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs">
-              <thead className="bg-[#171717] text-zinc-400 uppercase tracking-wider border-b border-zinc-800">
+              <thead className="bg-[#1E293B] text-zinc-400 uppercase tracking-wider border-b border-zinc-800">
                 <tr>
                   <th className="py-3 px-4">Project</th>
                   <th className="py-3 px-4">Client</th>
@@ -439,11 +439,11 @@ export default function PortfolioManagementPage() {
                       </div>
                     </td>
                     <td className="py-3 px-4 text-zinc-300">{proj.client_name}</td>
-                    <td className="py-3 px-4 text-[#E8C477]">{proj.category_name}</td>
+                    <td className="py-3 px-4 text-[#06B6D4]">{proj.category_name}</td>
                     <td className="py-3 px-4">
                       {proj.is_featured ? (
-                        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[#D6A64B] bg-[#D6A64B]/10 px-2 py-0.5 rounded border border-[#D6A64B]/30">
-                          <Star className="w-3 h-3 fill-[#D6A64B]" />
+                        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[#2563FF] bg-[#2563FF]/10 px-2 py-0.5 rounded border border-[#2563FF]/30">
+                          <Star className="w-3 h-3 fill-[#2563FF]" />
                           <span>Featured</span>
                         </span>
                       ) : (
@@ -464,7 +464,7 @@ export default function PortfolioManagementPage() {
                     <td className="py-3 px-4 text-right space-x-2">
                       <button
                         onClick={() => handleEdit(proj)}
-                        className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#D6A64B] text-zinc-300 hover:text-[#080808] transition-colors"
+                        className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#2563FF] text-zinc-300 hover:text-white transition-colors"
                         title="Edit Project"
                       >
                         <Edit2 className="w-3.5 h-3.5" />

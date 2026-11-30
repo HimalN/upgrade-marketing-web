@@ -59,12 +59,12 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
   const Icon = ICON_MAP[service.icon_name] || Sparkles;
 
   return (
-    <div className="pt-28 pb-16 bg-[#080808]">
+    <div className="pt-28 pb-16 bg-[#0B1026]">
       {/* Breadcrumb & Navigation */}
       <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 py-6">
         <Link
           href="/services"
-          className="inline-flex items-center gap-2 text-xs uppercase tracking-wider text-zinc-400 hover:text-[#E8C477] transition-colors"
+          className="inline-flex items-center gap-2 text-xs uppercase tracking-wider text-zinc-400 hover:text-[#06B6D4] transition-colors"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Back to All Services</span>
@@ -77,11 +77,11 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7 space-y-6">
               <div className="flex items-center gap-3">
-                <div className="w-14 h-14 rounded-2xl bg-[#171717] border border-[#D6A64B]/40 flex items-center justify-center text-[#E8C477] shadow-xl">
+                <div className="w-14 h-14 rounded-2xl bg-[#1E293B] border border-[#2563FF]/40 flex items-center justify-center text-[#06B6D4] shadow-xl">
                   <Icon className="w-7 h-7" />
                 </div>
                 {service.starting_price && (
-                  <span className="px-3.5 py-1 rounded-full bg-[#171717] border border-[#D6A64B]/30 text-xs font-bold text-[#E8C477]">
+                  <span className="px-3.5 py-1 rounded-full bg-[#1E293B] border border-[#2563FF]/30 text-xs font-bold text-[#06B6D4]">
                     Starting from {service.starting_price}
                   </span>
                 )}
@@ -98,7 +98,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               <div className="pt-4 flex flex-wrap items-center gap-4">
                 <Link
                   href={`/contact?service=${encodeURIComponent(service.title)}`}
-                  className="px-8 py-4 rounded-full bg-gradient-to-r from-[#D6A64B] via-[#E8C477] to-[#D6A64B] text-[#080808] font-bold text-sm shadow-[0_0_25px_rgba(214,166,75,0.3)] hover:shadow-[0_0_40px_rgba(214,166,75,0.5)] transition-all flex items-center gap-2"
+                  className="px-8 py-4 rounded-full bg-gradient-to-r from-[#2563FF] via-[#06B6D4] to-[#2563FF] text-white font-bold text-sm shadow-[0_0_25px_rgba(37, 99, 255,0.3)] hover:shadow-[0_0_40px_rgba(37, 99, 255,0.5)] transition-all flex items-center gap-2"
                 >
                   <PhoneCall className="w-4 h-4" />
                   <span>Book Consultation for this Service</span>
@@ -107,7 +107,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
             </div>
 
             {/* Main Cover Image */}
-            <div className="lg:col-span-5 relative aspect-[4/3] rounded-3xl overflow-hidden border border-[#D6A64B]/40 shadow-2xl">
+            <div className="lg:col-span-5 relative aspect-[4/3] rounded-3xl overflow-hidden border border-[#2563FF]/40 shadow-2xl">
               <Image
                 src={service.cover_image}
                 alt={service.title}
@@ -122,7 +122,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       </section>
 
       {/* Deep Dive Breakdown */}
-      <section className="py-20 border-t border-zinc-800/80 bg-[#0c0c0c]">
+      <section className="py-20 border-t border-zinc-800/80 bg-[#0B1026]">
         <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             {/* Left Column: Full Description & Deliverables (Span 8) */}
@@ -138,14 +138,14 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
               {/* Core Features / Deliverables */}
               {service.features && service.features.length > 0 && (
-                <div className="p-8 rounded-3xl bg-[#141414] border border-[rgba(214,166,75,0.22)] space-y-6">
-                  <h3 className="text-xl font-bold text-white border-l-2 border-[#D6A64B] pl-3">
+                <div className="p-8 rounded-3xl bg-[#1E293B] border border-[rgba(37, 99, 255,0.22)] space-y-6">
+                  <h3 className="text-xl font-bold text-white border-l-2 border-[#2563FF] pl-3">
                     What We Deliver
                   </h3>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     {service.features.map((feat, idx) => (
                       <div key={idx} className="flex items-start gap-3 text-sm text-zinc-300">
-                        <Check className="w-5 h-5 text-[#D6A64B] shrink-0 mt-0.5" />
+                        <Check className="w-5 h-5 text-[#2563FF] shrink-0 mt-0.5" />
                         <span className="leading-snug">{feat}</span>
                       </div>
                     ))}
@@ -155,14 +155,14 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
               {/* Benefits */}
               {service.benefits && service.benefits.length > 0 && (
-                <div className="p-8 rounded-3xl bg-[#141414] border border-zinc-800 space-y-4">
-                  <h3 className="text-xl font-bold text-white border-l-2 border-[#D6A64B] pl-3">
+                <div className="p-8 rounded-3xl bg-[#1E293B] border border-zinc-800 space-y-4">
+                  <h3 className="text-xl font-bold text-white border-l-2 border-[#2563FF] pl-3">
                     Measurable Commercial Impact
                   </h3>
                   <ul className="space-y-3">
                     {service.benefits.map((benefit, idx) => (
                       <li key={idx} className="flex items-start gap-3 text-sm text-zinc-400">
-                        <ShieldCheck className="w-4 h-4 text-[#E8C477] shrink-0 mt-0.5" />
+                        <ShieldCheck className="w-4 h-4 text-[#06B6D4] shrink-0 mt-0.5" />
                         <span>{benefit}</span>
                       </li>
                     ))}
@@ -173,7 +173,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
             {/* Right Column: Sticky Quote Card (Span 4) */}
             <div className="lg:col-span-4">
-              <div className="sticky top-28 p-8 rounded-3xl bg-[#111111] border border-[#D6A64B]/40 shadow-2xl space-y-6">
+              <div className="sticky top-28 p-8 rounded-3xl bg-[#1E293B] border border-[#2563FF]/40 shadow-2xl space-y-6">
                 <h3 className="text-xl font-bold text-white">Start Your Project</h3>
                 <p className="text-xs text-zinc-400 leading-relaxed">
                   Have questions about timelines, team allocation, or custom pricing? Contact our
@@ -186,13 +186,13 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   </div>
                   <div className="flex items-center justify-between text-xs text-zinc-300">
                     <span>Executive Care:</span>
-                    <span className="font-semibold text-[#D6A64B]">Direct Partner Access</span>
+                    <span className="font-semibold text-[#2563FF]">Direct Partner Access</span>
                   </div>
                 </div>
 
                 <Link
                   href={`/contact?service=${encodeURIComponent(service.title)}`}
-                  className="w-full py-4 rounded-xl bg-gradient-to-r from-[#F5DFA9] via-[#D6A64B] to-[#99732B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 hover:shadow-[0_0_20px_rgba(214,166,75,0.4)] transition-all"
+                  className="w-full py-4 rounded-xl bg-gradient-to-r from-[#2563FF] via-[#06B6D4] to-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 hover:shadow-[0_0_20px_rgba(37, 99, 255,0.4)] transition-all"
                 >
                   <span>Request Proposal</span>
                   <ArrowRight className="w-4 h-4" />
@@ -209,7 +209,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 space-y-12">
             <div className="flex items-center justify-between">
               <div>
-                <span className="text-xs font-bold uppercase tracking-widest text-[#D6A64B]">
+                <span className="text-xs font-bold uppercase tracking-widest text-[#2563FF]">
                   EVIDENCE OF EXCELLENCE
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-black text-white mt-1">
@@ -218,7 +218,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               </div>
               <Link
                 href="/portfolio"
-                className="text-xs font-bold text-[#E8C477] hover:text-white uppercase tracking-wider flex items-center gap-1"
+                className="text-xs font-bold text-[#06B6D4] hover:text-white uppercase tracking-wider flex items-center gap-1"
               >
                 <span>View Full Archive</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -230,7 +230,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 <Link
                   key={proj.id}
                   href={`/portfolio/${proj.slug}`}
-                  className="group rounded-2xl overflow-hidden bg-[#111111] border border-zinc-800 hover:border-[#D6A64B]/60 transition-all flex flex-col"
+                  className="group rounded-2xl overflow-hidden bg-[#1E293B] border border-zinc-800 hover:border-[#2563FF]/60 transition-all flex flex-col"
                 >
                   <div className="relative aspect-[16/10] w-full overflow-hidden">
                     <Image
@@ -242,10 +242,10 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                     />
                   </div>
                   <div className="p-6 space-y-2">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-[#D6A64B]">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-[#2563FF]">
                       {proj.client_name}
                     </span>
-                    <h4 className="text-base font-bold text-white group-hover:text-[#E8C477] transition-colors">
+                    <h4 className="text-base font-bold text-white group-hover:text-[#06B6D4] transition-colors">
                       {proj.title}
                     </h4>
                   </div>

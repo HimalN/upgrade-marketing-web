@@ -92,7 +92,7 @@ export default function CategoriesManagementPage() {
 
         <button
           onClick={handleCreateNew}
-          className="px-5 py-2.5 rounded-xl bg-[#D6A64B] text-[#080808] font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:bg-[#E8C477]"
+          className="px-5 py-2.5 rounded-xl bg-[#2563FF] text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg hover:bg-[#06B6D4]"
         >
           <Plus className="w-4 h-4" />
           <span>New Category</span>
@@ -102,7 +102,7 @@ export default function CategoriesManagementPage() {
       {isEditing && (
         <form
           onSubmit={handleSave}
-          className="p-6 rounded-2xl bg-[#111111] border border-[#D6A64B] space-y-4 text-xs"
+          className="p-6 rounded-2xl bg-[#1E293B] border border-[#2563FF] space-y-4 text-xs"
         >
           <div className="flex items-center justify-between pb-2 border-b border-zinc-800">
             <h3 className="font-bold text-white text-sm">Category Details</h3>
@@ -129,7 +129,7 @@ export default function CategoriesManagementPage() {
                   }))
                 }
                 required
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
             <div>
@@ -141,7 +141,7 @@ export default function CategoriesManagementPage() {
                   setCurrentCat((prev) => ({ ...prev, slug: slugify(e.target.value) }))
                 }
                 required
-                className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+                className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
               />
             </div>
           </div>
@@ -152,7 +152,7 @@ export default function CategoriesManagementPage() {
               type="text"
               value={currentCat.description || ""}
               onChange={(e) => setCurrentCat((prev) => ({ ...prev, description: e.target.value }))}
-              className="w-full bg-[#080808] border border-zinc-800 rounded-lg px-3 py-2 text-white"
+              className="w-full bg-[#0B1026] border border-zinc-800 rounded-lg px-3 py-2 text-white"
             />
           </div>
 
@@ -166,7 +166,7 @@ export default function CategoriesManagementPage() {
             </button>
             <button
               type="submit"
-              className="px-5 py-2 rounded-lg bg-[#D6A64B] text-[#080808] font-bold"
+              className="px-5 py-2 rounded-lg bg-[#2563FF] text-white font-bold"
             >
               Save
             </button>
@@ -174,10 +174,10 @@ export default function CategoriesManagementPage() {
         </form>
       )}
 
-      <div className="p-6 rounded-3xl bg-[#111111] border border-zinc-800">
+      <div className="p-6 rounded-3xl bg-[#1E293B] border border-zinc-800">
         {isLoading ? (
           <div className="py-12 text-center">
-            <RefreshCw className="w-6 h-6 text-[#D6A64B] animate-spin mx-auto" />
+            <RefreshCw className="w-6 h-6 text-[#2563FF] animate-spin mx-auto" />
           </div>
         ) : (
           <div className="divide-y divide-zinc-800">
@@ -190,7 +190,7 @@ export default function CategoriesManagementPage() {
                 <div className="flex items-center space-x-2">
                   <button
                     onClick={() => handleEdit(cat)}
-                    className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#D6A64B] text-zinc-300 hover:text-[#080808]"
+                    className="p-1.5 rounded-lg bg-zinc-800 hover:bg-[#2563FF] text-zinc-300 hover:text-white"
                   >
                     <Edit2 className="w-3.5 h-3.5" />
                   </button>

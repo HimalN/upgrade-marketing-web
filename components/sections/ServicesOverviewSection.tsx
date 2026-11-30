@@ -39,17 +39,17 @@ export default function ServicesOverviewSection({
   subtitle = "Creative Solutions. Powerful Strategies. Measurable Results.",
 }: ServicesOverviewSectionProps) {
   return (
-    <section id="services" className="py-20 bg-[#080808] relative overflow-hidden scroll-mt-20 lg:scroll-mt-24">
+    <section id="services" className="py-20 bg-transparent relative overflow-hidden scroll-mt-20 lg:scroll-mt-24">
       {/* Glow elements */}
-      <div className="absolute top-1/3 right-0 w-96 h-96 bg-[#D6A64B]/5 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-10 left-10 w-96 h-96 bg-[#E8C477]/5 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/3 right-0 w-96 h-96 bg-[#2563FF]/5 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute bottom-10 left-10 w-96 h-96 bg-[#06B6D4]/5 rounded-full blur-[140px] pointer-events-none" />
 
       <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-14 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#171717] border border-[#D6A64B]/30">
-            <Sparkles className="w-3.5 h-3.5 text-[#E8C477]" />
-            <span className="text-[10px] sm:text-xs font-semibold tracking-wider text-[#F5DFA9]">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1E293B] border border-[#2563FF]/30">
+            <Sparkles className="w-3.5 h-3.5 text-[#06B6D4]" />
+            <span className="text-[10px] sm:text-xs font-semibold tracking-wider text-[#93C5FD]">
               Capabilities & Expertise
             </span>
           </div>
@@ -70,7 +70,7 @@ export default function ServicesOverviewSection({
             return (
               <div
                 key={service.id || index}
-                className="group relative rounded-2xl bg-[#111111] border border-[rgba(214,166,75,0.22)] hover:border-[#D6A64B]/70 transition-all duration-300 flex flex-col overflow-hidden hover:shadow-[0_10px_35px_-10px_rgba(214,166,75,0.25)] hover:-translate-y-1"
+                className="group relative rounded-2xl bg-[#1E293B]/75 backdrop-blur-md border border-[rgba(37, 99, 255,0.22)] hover:border-[#2563FF]/70 transition-all duration-300 flex flex-col overflow-hidden hover:shadow-[0_10px_35px_-10px_rgba(37, 99, 255,0.25)] hover:-translate-y-1"
               >
                 {/* Service Image banner with overlay */}
                 <div className="relative h-48 w-full overflow-hidden bg-zinc-900">
@@ -81,16 +81,16 @@ export default function ServicesOverviewSection({
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-70 group-hover:opacity-90"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#111111] via-[#111111]/40 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1E293B] via-[#1E293B]/40 to-transparent" />
 
                   {/* Icon badge */}
-                  <div className="absolute top-4 left-4 w-12 h-12 rounded-xl bg-[#080808]/90 backdrop-blur-md border border-[#D6A64B]/50 flex items-center justify-center text-[#E8C477] shadow-lg group-hover:border-[#E8C477] transition-colors">
+                  <div className="absolute top-4 left-4 w-12 h-12 rounded-xl bg-[#0B1026]/90 backdrop-blur-md border border-[#2563FF]/50 flex items-center justify-center text-[#06B6D4] shadow-lg group-hover:border-[#06B6D4] transition-colors">
                     <IconComponent className="w-5 h-5" />
                   </div>
 
                   {/* Starting price tag */}
                   {service.starting_price && (
-                    <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#080808]/85 backdrop-blur-md border border-zinc-700 text-xs font-semibold text-zinc-300">
+                    <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#0B1026]/85 backdrop-blur-md border border-zinc-700 text-xs font-semibold text-zinc-300">
                       From {service.starting_price}
                     </div>
                   )}
@@ -99,7 +99,7 @@ export default function ServicesOverviewSection({
                 {/* Card Body */}
                 <div className="p-6 flex-1 flex flex-col justify-between space-y-6">
                   <div className="space-y-3">
-                    <h3 className="text-xl font-bold text-white group-hover:text-[#E8C477] transition-colors">
+                    <h3 className="text-xl font-bold text-white group-hover:text-[#06B6D4] transition-colors">
                       {service.title}
                     </h3>
                     <p className="text-sm text-zinc-400 line-clamp-3 leading-relaxed">
@@ -111,7 +111,7 @@ export default function ServicesOverviewSection({
                       <div className="pt-3 space-y-2 border-t border-zinc-800/80">
                         {service.features.slice(0, 3).map((feat, i) => (
                           <div key={i} className="flex items-start gap-2 text-xs text-zinc-300">
-                            <Check className="w-3.5 h-3.5 text-[#D6A64B] shrink-0 mt-0.5" />
+                            <Check className="w-3.5 h-3.5 text-[#2563FF] shrink-0 mt-0.5" />
                             <span>{feat}</span>
                           </div>
                         ))}
@@ -123,7 +123,7 @@ export default function ServicesOverviewSection({
                   <div className="pt-4 border-t border-zinc-800/60 flex items-center justify-between">
                     <Link
                       href={`/services/${service.slug}`}
-                      className="inline-flex items-center gap-1.5 text-xs uppercase tracking-wider font-bold text-[#E8C477] group-hover:text-white transition-colors"
+                      className="inline-flex items-center gap-1.5 text-xs uppercase tracking-wider font-bold text-[#06B6D4] group-hover:text-white transition-colors"
                     >
                       <span>Learn More</span>
                       <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
@@ -131,7 +131,7 @@ export default function ServicesOverviewSection({
 
                     <Link
                       href={`/contact?service=${encodeURIComponent(service.title)}`}
-                      className="text-xs text-zinc-400 hover:text-[#D6A64B] transition-colors"
+                      className="text-xs text-zinc-400 hover:text-[#2563FF] transition-colors"
                     >
                       Inquire
                     </Link>
@@ -146,7 +146,7 @@ export default function ServicesOverviewSection({
         <div className="mt-16 text-center">
           <Link
             href="/services"
-            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-[#171717] border border-[#D6A64B]/40 text-white font-semibold text-sm hover:border-[#D6A64B] hover:text-[#E8C477] hover:shadow-[0_0_25px_rgba(214,166,75,0.2)] transition-all"
+            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-[#1E293B] border border-[#2563FF]/40 text-white font-semibold text-sm hover:border-[#2563FF] hover:text-[#06B6D4] hover:shadow-[0_0_25px_rgba(37, 99, 255,0.2)] transition-all"
           >
             <span>Explore All Capabilities</span>
             <ArrowRight className="w-4 h-4" />
