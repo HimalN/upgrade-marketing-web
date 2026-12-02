@@ -1,8 +1,11 @@
+import { requireAdminAuth } from "@/lib/auth/admin-session";
 import { NextRequest, NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
 
 export async function POST(req: NextRequest) {
+  const authError = await requireAdminAuth(req);
+  if (authError) return authError;
   try {
     const formData = await req.formData();
     const file = formData.get("file") as File | null;

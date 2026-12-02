@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 import { toast } from "sonner";
 import {
   ArrowRight,
@@ -19,8 +20,21 @@ import {
 } from "@/components/ui/Icons";
 
 export default function Footer() {
+  const router = useRouter();
   const [email, setEmail] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
+
+  // Hidden keyboard shortcut (Ctrl+Shift+A / Cmd+Shift+A) for admin login
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "a") {
+        e.preventDefault();
+        router.push("/admin/login");
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [router]);
 
   const handleNewsletter = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -252,16 +266,20 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-zinc-500 gap-4">
-          <p>© {new Date().getFullYear()} Upgrade Marketing Agency. All rights reserved.</p>
+          <p
+            onClick={(e) => {
+              if (e.detail === 3) router.push("/admin/login");
+            }}
+            className="select-none"
+          >
+            © {new Date().getFullYear()} Upgrade Marketing Agency. All rights reserved.
+          </p>
           <div className="flex items-center space-x-6">
             <Link href="/privacy" className="hover:text-[#06B6D4] transition-colors">
               Privacy Policy
             </Link>
             <Link href="/terms" className="hover:text-[#06B6D4] transition-colors">
               Terms of Engagement
-            </Link>
-            <Link href="/admin/login" className="hover:text-[#2563FF] font-semibold transition-colors">
-              Administrative CMS
             </Link>
           </div>
         </div>

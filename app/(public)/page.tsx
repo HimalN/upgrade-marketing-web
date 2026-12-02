@@ -9,7 +9,6 @@ import TestimonialsSection from "@/components/sections/TestimonialsSection";
 import PricingSection from "@/components/sections/PricingSection";
 import CtaBannerSection from "@/components/sections/CtaBannerSection";
 import ContactSection from "@/components/sections/ContactSection";
-import ScrollSync from "@/components/canvas/ScrollSync";
 import {
   getSiteSettings,
   getHomepageSections,
@@ -55,14 +54,6 @@ export default async function HomePage() {
 
   return (
     <div className="flex flex-col">
-      {/* 3D Canvas Scroll & Section Tracking */}
-      <ScrollSync
-        servicesCount={services.length}
-        projectsCount={projects.filter((p) => p.is_featured).length}
-        teamCount={team.length}
-        packagesCount={packages.length}
-      />
-
       {/* 1. Hero Section */}
       <HeroSection
         badge={heroSec?.badge}

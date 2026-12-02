@@ -1,12 +1,17 @@
+import { requireAdminAuth } from "@/lib/auth/admin-session";
 import { NextRequest, NextResponse } from "next/server";
 import { getPricingPackages, savePricingPackage, deletePricingPackage } from "@/lib/data/cms-store";
 
 export async function GET() {
+  const authError = await requireAdminAuth();
+  if (authError) return authError;
   const packages = await getPricingPackages(false);
   return NextResponse.json({ success: true, data: packages });
 }
 
 export async function POST(req: NextRequest) {
+  const authError = await requireAdminAuth(req);
+  if (authError) return authError;
   try {
     const body = await req.json();
     if (!body.name || !body.price) {
@@ -20,6 +25,8 @@ export async function POST(req: NextRequest) {
 }
 
 export async function DELETE(req: NextRequest) {
+  const authError = await requireAdminAuth(req);
+  if (authError) return authError;
   try {
     const { searchParams } = new URL(req.url);
     const id = searchParams.get("id");

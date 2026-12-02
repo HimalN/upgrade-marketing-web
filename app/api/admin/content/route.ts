@@ -1,3 +1,4 @@
+import { requireAdminAuth } from "@/lib/auth/admin-session";
 import { NextRequest, NextResponse } from "next/server";
 import {
   getHomepageSections,
@@ -7,6 +8,8 @@ import {
 } from "@/lib/data/cms-store";
 
 export async function GET() {
+  const authError = await requireAdminAuth();
+  if (authError) return authError;
   const [sections, statistics] = await Promise.all([
     getHomepageSections(),
     getStatistics(),
@@ -15,6 +18,8 @@ export async function GET() {
 }
 
 export async function POST(req: NextRequest) {
+  const authError = await requireAdminAuth(req);
+  if (authError) return authError;
   try {
     const { type, data } = await req.json();
     if (type === "section") {

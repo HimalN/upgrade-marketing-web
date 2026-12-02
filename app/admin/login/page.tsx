@@ -9,8 +9,8 @@ import { Lock, Mail, ArrowRight, ShieldCheck, KeyRound, Sparkles } from "lucide-
 
 export default function AdminLoginPage() {
   const router = useRouter();
-  const [email, setEmail] = useState("admin@upgrademarketing.agency");
-  const [password, setPassword] = useState("UpgradeMaster2026!");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const [isLoading, setIsLoading] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {

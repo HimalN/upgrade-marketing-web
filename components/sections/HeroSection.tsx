@@ -23,21 +23,6 @@ export default function HeroSection({
 }: HeroSectionProps) {
   return (
     <section id="hero" className="relative min-h-[85vh] lg:min-h-[88vh] flex items-center justify-center pt-24 pb-14 sm:pt-28 sm:pb-16 lg:pt-36 lg:pb-24 overflow-hidden bg-transparent">
-      {/* Background radial gold glow effects */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] sm:w-[600px] lg:w-[800px] h-[500px] sm:h-[600px] lg:h-[800px] bg-[#2563FF]/10 rounded-full blur-[120px] sm:blur-[140px] pointer-events-none" />
-      <div className="absolute -top-32 -left-32 w-64 sm:w-80 h-64 sm:h-80 bg-[#06B6D4]/5 rounded-full blur-[100px] pointer-events-none" />
-      <div className="absolute bottom-10 right-0 w-64 sm:w-80 h-64 sm:h-80 bg-[#1D4ED8]/5 rounded-full blur-[100px] pointer-events-none" />
-
-      {/* Subtle luxury geometric grid overlay */}
-      <div
-        className="absolute inset-0 opacity-[0.03] pointer-events-none"
-        style={{
-          backgroundImage:
-            "linear-gradient(#2563FF 1px, transparent 1px), linear-gradient(90deg, #2563FF 1px, transparent 1px)",
-          backgroundSize: "60px 60px",
-        }}
-      />
-
       <div className="w-full max-w-[1820px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 relative z-10 text-center">
         {/* Floating badge */}
         <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-[#1E293B] border border-[#2563FF]/35 shadow-[0_0_20px_rgba(37, 99, 255,0.15)] mb-5 sm:mb-6">

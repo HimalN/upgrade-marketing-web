@@ -7,6 +7,7 @@ import { useAscentStore } from "@/lib/store/ascent-store";
 
 export default function GoldGridFloor() {
   const meshRef = useRef<THREE.Mesh>(null);
+  const mouse = useAscentStore((state) => state.mouse);
   const prefersReducedMotion = useAscentStore(
     (state) => state.prefersReducedMotion
   );
@@ -46,9 +47,13 @@ export default function GoldGridFloor() {
       const by = basePositions[i * 3 + 1];
       const bz = basePositions[i * 3 + 2];
 
+      const cursorDist = Math.hypot(bx - mouse.x * 10, bz - mouse.y * 8);
+      const cursorRipple = Math.exp(-cursorDist * 0.22) * 0.65;
+
       const wave =
         Math.sin(bx * 0.35 + t * 0.9) * 0.42 +
-        Math.cos(bz * 0.4 + t * 0.7) * 0.32;
+        Math.cos(bz * 0.4 + t * 0.7) * 0.32 +
+        cursorRipple;
       arr[i * 3 + 1] = by + wave;
     }
     posAttr.needsUpdate = true;

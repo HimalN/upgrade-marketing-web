@@ -114,12 +114,6 @@ export default function Navbar() {
 
           {/* Desktop CTA Buttons */}
           <div className="hidden lg:flex items-center gap-3">
-            <Link
-              href="/admin/login"
-              className="text-xs uppercase tracking-wider text-zinc-400 hover:text-[#2563FF] font-semibold px-2 py-1 transition-colors"
-            >
-              CMS Portal
-            </Link>
             <a
               href={pathname === "/" ? "#contact" : "/#contact"}
               className="relative inline-flex items-center justify-center p-0.5 overflow-hidden text-xs font-semibold rounded-full group bg-gradient-to-r from-[#2563FF] via-[#93C5FD] to-[#2563FF] hover:shadow-[0_0_20px_rgba(37, 99, 255,0.4)] transition-all active:scale-95 cursor-pointer"
@@ -183,13 +177,6 @@ export default function Navbar() {
                 <PhoneCall className="w-3.5 h-3.5" />
                 <span>Request Custom Proposal</span>
               </a>
-              <Link
-                href="/admin/login"
-                onClick={() => setMobileMenuOpen(false)}
-                className="w-full py-2 text-center text-xs uppercase tracking-wider text-zinc-400 hover:text-white"
-              >
-                Access Admin Dashboard
-              </Link>
             </div>
           </nav>
         </div>

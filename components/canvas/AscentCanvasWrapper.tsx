@@ -39,6 +39,18 @@ export default function AscentCanvasWrapper() {
   const [mounted, setMounted] = useState(false);
   const [canRenderWebGL, setCanRenderWebGL] = useState(true);
   const setDeviceState = useAscentStore((state) => state.setDeviceState);
+  const setMouse = useAscentStore((state) => state.setMouse);
+
+  useEffect(() => {
+    const onPointerMove = (e: PointerEvent) => {
+      const nx = (e.clientX / window.innerWidth) * 2 - 1;
+      const ny = -((e.clientY / window.innerHeight) * 2 - 1);
+      setMouse(nx, ny);
+    };
+
+    window.addEventListener("pointermove", onPointerMove, { passive: true });
+    return () => window.removeEventListener("pointermove", onPointerMove);
+  }, [setMouse]);
 
   useEffect(() => {
     setMounted(true);
